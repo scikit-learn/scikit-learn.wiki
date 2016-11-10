@@ -33,7 +33,7 @@ git push -f
 
 Check out pull requests to your local repo
 ==========================================
-https://gist.github.com/3342247
+fetch = +refs/pull/*/head:refs/upstream/origin/pr/*
 
 Find & replace in the whole repo
 =================================
