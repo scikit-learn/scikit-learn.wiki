@@ -1,5 +1,5 @@
   * Write the changelog (doc/whats_new.rst). Commit counts can be generated using
-       ``git log <last_release>.. | git shortlog -s -n``
+       ``git log <last_release>.. | git shortlog -s -n`` for sorting by commits or ``git log 0.18..HEAD | git shortlog  -s | cut -c 8-`` for sorting by names (and not showing commit counts)
 
 
   * Fix Milestone issues
