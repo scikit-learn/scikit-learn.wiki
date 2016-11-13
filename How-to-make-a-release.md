@@ -1,5 +1,5 @@
   * Write the changelog (doc/whats_new.rst). Commit counts can be generated using
-       ``git log <last_release>.. | git shortlog -s -n`` for sorting by commits or ``git log 0.18..HEAD | git shortlog  -s | cut -c 8-`` for sorting by names (and not showing commit counts)
+       ``git log <last_release>.. | git shortlog -s -n`` for sorting by commits or ``git log ..HEAD | git shortlog  -s | cut -c 8-`` for sorting by names (and not showing commit counts)
 
 
   * Fix Milestone issues
@@ -44,9 +44,8 @@
 
   * untar and test it
 
-  * upload package to sourceforge, Set the default download to the new release.
+  * ~~upload package to sourceforge, Set the default download to the new release.~~ not any more
 
-  * Build the docs and push them to the https://github.com/scikit-learn/scikit-learn.github.io repo under ``stable/``
 
   * Upload both the tarball and the wheel packages to PyPi with ``python setup.py upload_all`` (you might need to ``python setup.py register`` first)
   
