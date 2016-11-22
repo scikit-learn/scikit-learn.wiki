@@ -33,7 +33,9 @@ git push -f
 
 Check out pull requests to your local repo
 ==========================================
-fetch = +refs/pull/*/head:refs/upstream/origin/pr/*
+``
+fetch = +refs/pull/*/head:refs/upstream/pr/*
+``
 
 Find & replace in the whole repo
 =================================
