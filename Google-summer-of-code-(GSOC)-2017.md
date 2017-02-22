@@ -62,7 +62,10 @@ Gaël
 
 **Disclaimer**: We are planning to take very few student this time for GSoC 2017 as we have very little time to mentor. Please e-mail the [list](https://lists.sourceforge.net/lists/listinfo/scikit-learn-general) to see if mentors are available for a project.
 
+## Improve online learning for linear models
 
+For instance by adding adagrad, and doing a lot of benching
+A tool to set the learning rate on a few epochs would be nice too
 
 **NOTE:**
 
