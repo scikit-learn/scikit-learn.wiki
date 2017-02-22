@@ -2,13 +2,15 @@
 
 Scikit-learn is a machine learning module in Python. See http://scikit-learn.org for more details.
 
-Scikit-learn is taking part of the GSoC trough the Python Software Foundation: http://wiki.python.org/moin/SummerOfCode
+Scikit-learn is taking part of the GSoC trough the Python Software Foundation: http://python-gsoc.org/
 
 # Instructions to student: achieving a good proposal
 
 **Difficulty**: Scikit-learn is a technical project. Contributing via a GSoC requires a number of expertise in Python coding as well as numerical and machine learning algorithms.
 
-**Important**: Read: [Expectations for prospective students](http://wiki.python.org/moin/SummerOfCode/Expectations)
+**Important**: Read: http://write.flossmanuals.net/gsocstudentguide/what-is-google-summer-of-code/
+https://wiki.python.org/moin/SummerOfCode/Expectations
+https://wiki.python.org/moin/SummerOfCode/FrequentlyAskedQuestions
 
 **Application template**: https://wiki.python.org/moin/SummerOfCode/ApplicationTemplate2015 Please follow this template.
 
