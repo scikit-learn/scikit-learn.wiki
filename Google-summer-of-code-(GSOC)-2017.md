@@ -64,8 +64,9 @@ Gaël
 
 ## Improve online learning for linear models
 
-For instance by adding adagrad, and doing a lot of benching
-A tool to set the learning rate on a few epochs would be nice too
+- Add the multinomial logistic loss to the SGD
+- Can we do better than standard /averaging SGD, for instance by adding adagrad? This will require doing a lot of benching.
+- A tool to set the learning rate on a few epochs would be nice too
 
 **NOTE:**
 
