@@ -68,6 +68,14 @@ Gaël
 - Can we do better than standard /averaging SGD, for instance by adding adagrad? This will require doing a lot of benching.
 - A tool to set the learning rate on a few epochs would be nice too
 
+## Parallel Decision Tree Building
+
+- Currently parallelization occurs by building separate trees each in parallel
+- We would like to add in parallel building of a single decision tree, specifically to allow for parallelized gradient boosting
+- This will likely involve refactoring the underlying tree code significantly and so those who are familiar with tree building or the tree code base as it exists are preferred
+- Benchmarks will focus on speed improvements, and accuracy for a given amount of time
+- The ideal implementation will provide near-linear improvements with an increasing number of jobs and work with all existing code, simply providing users with an addition parameter `n_jobs` at the decision tree level
+
 **NOTE:**
 
 Please **don't** propose a new feature as we already have a lot of work/PRs in the pipeline.
