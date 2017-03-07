@@ -60,6 +60,8 @@ Gaël
 
 # A list of topics for a Google summer of code (GSOC) 2017
 
+If you want to apply for the GSoC, you should prepare an application based on one of the ideas below. I good idea is to prepare this application in a public place (a google doc, or a Gist) and to get some feedback on the application from core contributors and potential mentors. 
+
 **Disclaimer**: We are planning to take very few student this time for GSoC 2017 as we have very little time to mentor. Please e-mail the [list](https://lists.sourceforge.net/lists/listinfo/scikit-learn-general) to see if mentors are available for a project.
 
 ## Improve online learning for linear models
