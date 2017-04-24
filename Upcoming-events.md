@@ -28,6 +28,7 @@ Indicate on what you want to work on.
 - Jan Margeta
 - Raghav RV
 - Bertrand Thirion (5-7)
+- Elvis Dohmatob
 
 **Suggested tasks**
 
