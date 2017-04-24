@@ -29,6 +29,7 @@ Indicate on what you want to work on.
 - Raghav RV
 - Bertrand Thirion (5-7)
 - Elvis Dohmatob
+- Nicolas Goix
 
 **Suggested tasks**
 
