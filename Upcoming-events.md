@@ -26,6 +26,7 @@ Indicate on what you want to work on.
 - Andreas Mueller
 - Vlad Niculae
 - Jan Margeta
+- Raghav RV
 
 **Suggested tasks**
 
