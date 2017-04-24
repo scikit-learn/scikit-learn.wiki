@@ -30,6 +30,7 @@ Indicate on what you want to work on.
 - Bertrand Thirion (5-7)
 - Elvis Dohmatob
 - Nicolas Goix
+- Roman Yurchak
 
 **Suggested tasks**
 
