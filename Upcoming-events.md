@@ -27,6 +27,7 @@ Indicate on what you want to work on.
 - Vlad Niculae
 - Jan Margeta
 - Raghav RV
+- Bertrand Thirion (5-7)
 
 **Suggested tasks**
 
