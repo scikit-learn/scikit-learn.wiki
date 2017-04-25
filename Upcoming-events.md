@@ -31,6 +31,7 @@ Indicate on what you want to work on.
 - Elvis Dohmatob
 - Nicolas Goix
 - Roman Yurchak
+- Tom Dupré la Tour
 
 **Suggested tasks**
 
