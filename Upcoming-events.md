@@ -32,6 +32,7 @@ Indicate on what you want to work on.
 - Nicolas Goix
 - Roman Yurchak
 - Tom Dupré la Tour
+- Albert Thomas
 
 **Suggested tasks**
 
