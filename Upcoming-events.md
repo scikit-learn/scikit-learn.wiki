@@ -24,7 +24,7 @@ Indicate on what you want to work on.
 - Olivier Grisel
 - Lemaitre Guillaume
 - Andreas Mueller
-- Vlad Niculae
+- Vlad Niculae (linear models / matrix factorization / sklearn-contrib--friendly common tests / docs)
 - Jan Margeta
 - Raghav RV
 - Bertrand Thirion (5-7)
