@@ -33,6 +33,7 @@ Indicate on what you want to work on.
 - Roman Yurchak
 - Tom Dupré la Tour
 - Albert Thomas
+- Mohamed Maskani Filali
 
 **Suggested tasks**
 
