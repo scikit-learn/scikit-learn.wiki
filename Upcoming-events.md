@@ -34,6 +34,7 @@ Indicate on what you want to work on.
 - Tom Dupré la Tour
 - Albert Thomas
 - Mohamed Maskani Filali
+- Arthur Imbert
 
 **Suggested tasks**
 
