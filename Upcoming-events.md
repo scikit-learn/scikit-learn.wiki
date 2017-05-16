@@ -35,6 +35,7 @@ Indicate on what you want to work on.
 - Albert Thomas
 - Mohamed Maskani Filali
 - Arthur Imbert
+- Joan Massich
 
 **Suggested tasks**
 
