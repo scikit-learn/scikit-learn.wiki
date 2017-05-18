@@ -37,6 +37,7 @@ Indicate on what you want to work on.
 - Arthur Imbert
 - Joan Massich
 - Romain Brault
+- Manoj Kumar
 
 **Suggested tasks**
 
