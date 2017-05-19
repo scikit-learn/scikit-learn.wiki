@@ -38,6 +38,7 @@ Indicate on what you want to work on.
 - Joan Massich
 - Romain Brault
 - Manoj Kumar
+- Joris Van den Bossche
 
 **Suggested tasks**
 
