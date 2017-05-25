@@ -36,7 +36,6 @@ Indicate on what you want to work on.
 - Mohamed Maskani Filali
 - Arthur Imbert
 - Joan Massich
-- Romain Brault
 - Paul Lagrée
 - Manoj Kumar
 - Joris Van den Bossche
