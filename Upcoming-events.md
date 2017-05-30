@@ -39,6 +39,7 @@ Indicate on what you want to work on.
 - Paul Lagrée
 - Manoj Kumar
 - Joris Van den Bossche
+- Nicolas Cordier
 
 **Suggested tasks**
 
