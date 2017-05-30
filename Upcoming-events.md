@@ -40,6 +40,7 @@ Indicate on what you want to work on.
 - Manoj Kumar
 - Joris Van den Bossche
 - Nicolas Cordier
+- Alexandre Abadie
 
 **Suggested tasks**
 
