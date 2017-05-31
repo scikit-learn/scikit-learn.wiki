@@ -41,6 +41,8 @@ Indicate on what you want to work on.
 - Joris Van den Bossche
 - Nicolas Cordier
 - Alexandre Abadie
+- Aurélien Bellet (June 7)
+- Nathalie Vauquier (June 7)
 
 **Suggested tasks**
 
