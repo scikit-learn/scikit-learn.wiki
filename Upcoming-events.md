@@ -4,7 +4,7 @@ Sprint planning
 Sprint @Paris - 6-10 June 2017
 ------------------------------
 
-We will be holding a sprint in Paris, June 6th to 10th.
+We will be holding a sprint in Paris, June 6th to 10th. Each day, the sprint will start at 9.30 am.
 
 **Location**
 
