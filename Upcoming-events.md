@@ -44,7 +44,9 @@ Indicate on what you want to work on.
 
 **Suggested tasks**
 
-The most important tasks are to finish off pull requests, fix bugs and close issues. For this, it can be useful to look at tickets labeled 'easy': https://github.com/scikit-learn/scikit-learn/issues?page=2&q=is%3Aopen+label%3Aeasy
+* The most important tasks are to finish off pull requests, fix bugs and close issues. For this, it can be useful to look at tickets labeled 'easy': https://github.com/scikit-learn/scikit-learn/issues?page=2&q=is%3Aopen+label%3Aeasy
+
+* Investigate memory usage of T-SNE (https://twitter.com/aparrish/status/869678010919727105)
 
 **Welcoming new contributors**
 
