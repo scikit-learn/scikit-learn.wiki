@@ -8,7 +8,7 @@ We will be holding a sprint in Paris, June 6th to 10th. Each day, the sprint wil
 
 **Location**
 
-The sprint will be hosted by Critéo ([Google Maps](https://goo.gl/maps/jMW4bHrE4vP2)) from Tuesday to Friday and in La Paillasse ([Google Maps](https://goo.gl/maps/eqUZmtMEwqw)) for Saturday
+The sprint will be hosted by Criteo ([Google Maps](https://goo.gl/maps/jMW4bHrE4vP2)) from Tuesday to Friday and in La Paillasse ([Google Maps](https://goo.gl/maps/eqUZmtMEwqw)) for Saturday
 http://www.criteo.com/fr/ - http://lapaillasse.org/
 
 **Social event**
