@@ -41,7 +41,7 @@ Indicate on what you want to work on.
 - Joris Van den Bossche
 - Nicolas Cordier
 - Alexandre Abadie
-- Aurélien Bellet (June 7)
+- Aurélien Bellet (June 7) --> metric learning, [#8602](https://github.com/scikit-learn/scikit-learn/pull/8602)
 - Nathalie Vauquier (June 7)
 
 **Suggested tasks**
