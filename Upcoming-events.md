@@ -27,7 +27,7 @@ Indicate on what you want to work on.
 - Vlad Niculae (linear models / matrix factorization / sklearn-contrib--friendly common tests / docs)
 - Jan Margeta
 - Raghav RV
-- Bertrand Thirion (5-7)
+- Bertrand Thirion (June 7)
 - Elvis Dohmatob
 - Nicolas Goix
 - Roman Yurchak
