@@ -32,7 +32,7 @@ Indicate on what you want to work on.
 - Nicolas Goix
 - Roman Yurchak
 - Tom Dupré la Tour
-- Albert Thomas (June 7-10) --> outlier detection consistency, [issue #8693](https://github.com/scikit-learn/scikit-learn/issues/8693)
+- Albert Thomas (June 7-10) --> [outlier detection consistency issue #8693](https://github.com/scikit-learn/scikit-learn/issues/8693), [SVDD PR #7910](https://github.com/scikit-learn/scikit-learn/pull/7910)
 - Mohamed Maskani Filali
 - Arthur Imbert
 - Joan Massich
