@@ -22,7 +22,7 @@ Indicate on what you want to work on.
 - Alex Gramfort
 - Loïc Estève
 - Olivier Grisel
-- Lemaitre Guillaume
+- Lemaitre Guillaume #8350, #8363, sampler
 - Andreas Mueller
 - Vlad Niculae (linear models / matrix factorization / sklearn-contrib--friendly common tests / docs)
 - Jan Margeta
