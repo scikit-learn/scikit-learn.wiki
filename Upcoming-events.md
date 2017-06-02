@@ -44,6 +44,7 @@ Indicate on what you want to work on.
 - Aurélien Bellet (June 7) --> metric learning, [#8602](https://github.com/scikit-learn/scikit-learn/pull/8602)
 - Nathalie Vauquier (June 7)
 - Thomas Moreau
+- Patricio Cerda
 
 **Suggested tasks**
 
