@@ -23,7 +23,7 @@ Indicate on what you want to work on.
 - Loïc Estève
 - Olivier Grisel
 - Lemaitre Guillaume #8350, #8363, sampler
-- Andreas Mueller
+- Andreas Mueller multiple metrics, one-hot encoder, average precision, estimator tags / estimator checks for instances
 - Vlad Niculae (linear models / matrix factorization / sklearn-contrib--friendly common tests / docs)
 - Jan Margeta
 - Raghav RV
