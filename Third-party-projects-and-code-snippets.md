@@ -4,6 +4,7 @@ This page references projects and code snippets (gists) which are compatible wit
 
 #### Different models and algorithms
 
+* [auto_ml](https://github.com/ClimbsRocks/auto_ml) Automated machine learning for production and analytics, built on top of scikit-learn. Trains production-ready pipelines with all the standard ML steps built in, and prints verbose analytics
 * [lightning](https://github.com/scikit-learn-contrib/lightning) Large-scale linear classification and regression in Python/Cython
 * [libOPF](https://github.com/LibOPF/LibOPF) Optimal path forest classifier
 * [pyIPCA](https://github.com/pickle27/pyIPCA) Incremental Principal Component Analysis
