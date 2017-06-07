@@ -46,6 +46,7 @@ Indicate on what you want to work on.
 - Thomas Moreau
 - Patricio Cerda
 - Denis Engemann (day not yet settled). Help merging the quantile normalizer and related documentation and testing #8363.
+- Thierry Guillemot
 
 **Suggested tasks**
 
