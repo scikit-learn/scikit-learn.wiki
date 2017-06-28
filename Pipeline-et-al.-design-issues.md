@@ -50,6 +50,8 @@ class SelectByName(FeatureSelectorMixin, BaseEstimator):
 
 ### Inconsistency between `get_params` and `set_params` treatment of sub-estimators ([#1769](https://github.com/scikit-learn/scikit-learn/issues/1769), [#1800](https://github.com/scikit-learn/scikit-learn/issues/1800))
 
+**FIXED**
+
 In order to support the `__` meta-estimator parameter notation, `get_params` needs to return a mapping to sub-estimators from their parameter prefixes (e.g. 'clf' in 'clf__C'). In `Pipeline` and `FeatureUnion`, unlike other meta-estimators, these prefixes do not correspond to attributes. Hence using `set_params` with one of these prefixes is broken (and may overwrite an existing attribute!) but raises no error.
 
 Solutions include:
@@ -58,7 +60,11 @@ Solutions include:
 
 ### Efficiently reusing partial models/transformations during grid search ([#2086](https://github.com/scikit-learn/scikit-learn/issues/2086))
 
+**FIXED**
+
 Pipelines and FeatureUnions in grid search may perform a lot of redundant work in fitting and transforming the same data for sub-pipelines. Caching these partial results may provide great efficiency gains; the simplest solution is to allow individual estimators to be cached, without special handling at the `Pipeline` level.
+
+### Doesn't clone
 
 ### Minor functionality and syntax issues:
 * constructor verbosity due to naming ([#2589](https://github.com/scikit-learn/scikit-learn/issues/2589))
