@@ -67,8 +67,8 @@ Pipelines and FeatureUnions in grid search may perform a lot of redundant work i
 ### Doesn't clone
 
 ### Minor functionality and syntax issues:
-* constructor verbosity due to naming ([#2589](https://github.com/scikit-learn/scikit-learn/issues/2589))
-* alternating or disabling components through `set_params()` ([#1769](https://github.com/scikit-learn/scikit-learn/issues/1769))
+* constructor verbosity due to naming ([#2589](https://github.com/scikit-learn/scikit-learn/issues/2589)) FIXED
+* alternating or disabling components through `set_params()` ([#1769](https://github.com/scikit-learn/scikit-learn/issues/1769)) FIXED
 * retrieving a final model in input feature space ([#2561](https://github.com/scikit-learn/scikit-learn/issues/2561), [#2568](https://github.com/scikit-learn/scikit-learn/issues/2568))
 * heterogeneous input in `FeatureUnion` ([#2034](https://github.com/scikit-learn/scikit-learn/issues/2034))
 * partitioning the `FeatureUnion` output space by transformer ([#1952](https://github.com/scikit-learn/scikit-learn/issues/1952))
