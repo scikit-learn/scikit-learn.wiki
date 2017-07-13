@@ -14,18 +14,19 @@
 
   * Create a new branch X.X. Next step for both branches separately (once for master, once for the release branch)
 
+  * Update the docs to build the new version of the stable website (final release only):
 
-  * Change the version number hardcoded in web page: doc/documentation.rst, and change the links on doc/documentation.rst to "other versions".
+      * Change the version number hardcoded in web page: doc/documentation.rst, and change the links on doc/documentation.rst to "other versions".
 
-  * add the previous stable to doc/support.rst
+      * Add the previous stable to doc/support.rst
 
-  * Change the links inside the menu bar in ``doc/themes/scikit-learn/layout.html``
+      * Change the links inside the menu bar in ``doc/themes/scikit-learn/layout.html``
 
-  * Update the news on doc/index.rst.
+      * Update the news on doc/index.rst.
 
-  * Change the version number in ``sklearn/__init__.py``.
+      * Change the version number in ``sklearn/__init__.py``.
 
-  * check on python 2.6, 2.7, 3.4, 3.5
+  * Check on python 2.6, 2.7, 3.4, 3.5, 3.6
 
   * Tag X.X branch as X.X. (use 'git tag -a' to annotate the tag, it make downstream packager's life easier)
 
