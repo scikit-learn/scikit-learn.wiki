@@ -24,7 +24,7 @@
 
       * Update the news on doc/index.rst.
 
-      * Change the version number in ``sklearn/__init__.py``.
+  * Change the version number in ``sklearn/__init__.py``.
 
   * Check on python 2.6, 2.7, 3.4, 3.5, 3.6
 
