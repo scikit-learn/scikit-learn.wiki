@@ -30,9 +30,7 @@
 
   * Tag X.X branch as X.X. (use 'git tag -a' to annotate the tag, it make downstream packager's life easier)
 
-  * Trigger the build of the OSX wheel packages by following the instructions of the readme of the [MacPython/scikit-learn-wheels](https://github.com/MacPython/scikit-learn-wheels) repo and check the results on travis at: https://travis-ci.org/MacPython/scikit-learn-wheels
-
-  * Check that [appveyor](https://ci.appveyor.com/project/sklearn-ci/scikit-learn) could successfully build and test the Windows wheel packages for the tagged commit.
+  * Trigger the build of the wheel packages for Linux, Windows and macOS by following the instructions of the readme of the [MacPython/scikit-learn-wheels](https://github.com/MacPython/scikit-learn-wheels) repo and check the results on travis at: https://travis-ci.org/MacPython/scikit-learn-wheels
 
   * Fetch the build artifacts of the release:
 
@@ -44,9 +42,6 @@
   * then ``python setup.py sdist`` will create a .tar.gz in the dist/ directory.
 
   * untar and test it
-
-  * ~~upload package to sourceforge, Set the default download to the new release.~~ not any more
-
 
   * Upload both the tarball and the wheel packages to PyPi with ``python setup.py upload_all`` (you might need to ``python setup.py register`` first)
   
