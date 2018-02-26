@@ -2,7 +2,7 @@
 
 Scikit-learn is a machine learning module in Python. See http://scikit-learn.org for more details.
 
-Scikit-learn is taking part of the GSoC trough the Python Software Foundation: http://wiki.python.org/moin/SummerOfCode
+Scikit-learn is taking part of the GSoC through the Python Software Foundation: http://wiki.python.org/moin/SummerOfCode
 
 # Instructions to student: achieving a good proposal
 
