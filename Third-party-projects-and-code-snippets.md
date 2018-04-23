@@ -1,5 +1,7 @@
 This page references projects and code snippets (gists) which are compatible with the scikit-learn API conventions.
 
+Compare also the list in the repository at [doc/related_projects.rst](https://github.com/scikit-learn/scikit-learn/blob/master/doc/related_projects.rst).
+
 ### Projects
 
 #### Different models and algorithms
