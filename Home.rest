@@ -1,4 +1,4 @@
-Welcome to the scikit-learn wiki.
+Welcome to the scikit-learn wiki
 =====================================
 `Homepage <http://scikit-learn.org>`_
 
