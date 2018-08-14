@@ -31,6 +31,7 @@ Improved handling of missing data
     * Non-trivial imputers
     * Learners directly handling missing data
     * An amputation sample generator to make parts of a dataset go missing
+    * Handling mixtures of categorical and continuous variables
 Passing around information that is not (X, y)
     Sample properties
         * We need to be able to pass sample weights to scorers in cross validation.
@@ -39,7 +40,8 @@ Passing around information that is not (X, y)
         * Feature names or descriptions should ideally be available to ``fit`` for, e.g. .
         * Per-feature handling (e.g. "is this a nominal / ordinal / English language text?") should also not need to be provided to estimator constructors, ideally, but should be available as metadata alongside `X`.
     Target information
-        We have problems getting the full set of classes to all components when the data is split/sampled.
+        * We have problems getting the full set of classes to all components when the data is split/sampled.
+        * We have no way to handle a mixture of categorical and continuous targets.
 Make it easier for external users to write Scikit-learn-compatible components
     * More flexible estimator checks that do not select by estimator name
     * Example of how to develop a meta-estimator
