@@ -6,8 +6,61 @@ Purpose of this document
 Structure of this document
 ==================================================
 
+Do we reference specific issues?
+
+Do we reference specific milestones?
+
 Architectural / general goals
 ==================================================
 
+Everything in sklearn should conform to our API contract
+    ``Pipeline`` and ``FeatureUnion`` modify their input parameters in ``fit``. Fixing this requires making sure we have a good grasp of their use cases to make sure all current functionality is maintained.
+Improved handling of Pandas DataFrames and SparseDataFrames
+    * document current handling
+    * column reordering issue
+    * avoiding unnecessary conversion to ndarray
+    * returning DataFrames from transformers
+    * getting DataFrames from dataset loaders
+    * Sparse currently not considered
+Improved handling of categorical features
+    * In trees
+    * In dataset loaders
+    * ?
+Improved handling of missing data
+    * Making sure meta-estimators are lenient towards missing data
+    * Non-trivial imputers
+    * Learners directly handling missing data
+    * An amputation sample generator to make parts of a dataset go missing
+Passing around information that is not (X, y)
+    Sample properties
+        * We need to be able to pass sample weights to scorers in cross validation.
+        * We should have standard/generalised ways of passing sample-wise properties around in meta-estimators.
+    Feature properties
+        * Feature names or descriptions should ideally be available to ``fit`` for, e.g. .
+        * Per-feature handling (e.g. "is this a nominal / ordinal / English language text?") should also not need to be provided to estimator constructors, ideally, but should be available as metadata alongside `X`.
+    Target information
+        We have problems getting the full set of classes to all components when the data is split/sampled.
+Make it easier for external users to write Scikit-learn-compatible components
+    * More flexible estimator checks that do not select by estimator name
+    * Example of how to develop a meta-estimator
+    * More self-sufficient running of scikit-learn-contrib or a similar resource
+Support resampling and sample reduction
+    TODO
+Better interfaces for interactive development
+    * ``__repr__`` and HTML visualisations of estimators
+    * Include plotting tools, not just as examples.
+Better tools for selecting hyperparameters with transductive estimators
+    Grid search and cross validation are not applicable to most clustering tasks. Stability-based selection is more relevant.
+
 Subpackage-specific goals
 ==================================================
+
+``sklearn.cluster``
+    * ?kmeans variants for non-Euclidean distances, if we can show these have benefits beyond hierarchical clustering.
+``sklearn.model_selection``
+    * multi-metric scoring is slow
+    * perhaps we want to be able to get back more than multiple metrics
+    * the handling of random states in CV splitters is a poor design and contradicts the validation of similar parameters in estimators.
+``sklearn.pipeline``
+    * Performance issues with Pipeline.memory
+    * see "Everything in sklearn should conform to our API contract" above
