@@ -1,0 +1,13 @@
+This draft will become ROADMAP.rst and will be published in the Scikit-learn documentation. It is being constructed on the wiki to encourage fluid collaboration.
+
+Purpose of this document
+==================================================
+
+Structure of this document
+==================================================
+
+Architectural / general goals
+==================================================
+
+Subpackage-specific goals
+==================================================
