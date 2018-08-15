@@ -63,10 +63,14 @@ Subpackage-specific goals
 
 ``sklearn.cluster``
     * ?kmeans variants for non-Euclidean distances, if we can show these have benefits beyond hierarchical clustering.
+``sklearn.ensemble``
+    * a stacking implementation
 ``sklearn.model_selection``
     * multi-metric scoring is slow
     * perhaps we want to be able to get back more than multiple metrics
     * the handling of random states in CV splitters is a poor design and contradicts the validation of similar parameters in estimators.
+``sklearn.neighbors``
+    * Ability to substitute a custom/approximate/precomputed nearest neighbors implementation for ours in all/most contexts that nearest neighbors are used for learning.
 ``sklearn.pipeline``
     * Performance issues with Pipeline.memory
     * see "Everything in sklearn should conform to our API contract" above
