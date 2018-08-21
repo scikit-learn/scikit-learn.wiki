@@ -77,7 +77,13 @@ Improved tools for model diagnostics and basic inference
 Better tools for selecting hyperparameters with transductive estimators
     Grid search and cross validation are not applicable to most clustering tasks. Stability-based selection is more relevant.
 
-* Better logging
+Better logging
+	* TODO
+
+Better support for manual and automatic pipeline building
+	* Estimator tags for declaring capabilities
+    * Easier way to construct complex pipelines
+    * provide search ranges for common estimators??
 
 ??Backwards-compatible de/serialization of some estimators
     Currently serialization (with pickle) breaks across versions. While we may not be able to get around other limitations of pickle re security etc, it would be great to offer cross-version safety from version 1.0.
