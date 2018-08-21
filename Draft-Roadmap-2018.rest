@@ -24,7 +24,7 @@ A more subtle change over the last decade is that, due to changing interests in 
 
 Scikit-learn remains very popular in practice for trying out canonical machine learning techniques, particularly for applications in experimental science and in data science. A lot of what we provide is now very mature. But it can be costly to maintain, and we cannot therefore include arbitrary new implementations. Yet Scikit-learn is also essential in defining an API framework for the development of interoperable machine learning components external to the core library.
 
-Thus our main goals in this era are to:
+**Thus our main goals in this era are to:**
 
 * continue maintaining a high-quality, well-documented collection of canonical tools for data processing and machine learning within the current scope (i.e. rectangular data largely invariant to column and row order; predicting targets with simple structure)
 * improve the ease for users to develop and publish external components
