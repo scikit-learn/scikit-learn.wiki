@@ -86,6 +86,9 @@ Better support for manual and automatic pipeline building
 
 ??Backwards-compatible de/serialization of some estimators
     Currently serialization (with pickle) breaks across versions. While we may not be able to get around other limitations of pickle re security etc, it would be great to offer cross-version safety from version 1.0.
+Improved tracking of optimization
+    * Verbose is not very friendly and should use a standard logging library
+    * Callbacks or a similar system would facilitate logging and early stopping
 
 Subpackage-specific goals
 ==================================================
