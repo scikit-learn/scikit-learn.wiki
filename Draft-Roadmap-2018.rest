@@ -78,6 +78,8 @@ Better tools for selecting hyperparameters with transductive estimators
     Grid search and cross validation are not applicable to most clustering tasks. Stability-based selection is more relevant.
 Better logging
 	* TODO
+Allow fine-grained parallelism in cython
+	* TODO
 Better support for manual and automatic pipeline building
     * Easier way to construct complex pipelines
     * provide search ranges for common estimators??
