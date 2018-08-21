@@ -7,6 +7,7 @@ Structure of this document
 ==================================================
 
 Do we reference specific issues?
+(@amueller says yes because they contain detailed information)
 
 Do we reference specific milestones?
 
