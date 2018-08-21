@@ -76,12 +76,9 @@ Improved tools for model diagnostics and basic inference
     * alternative feature importances implementations (e.g. methods or wrappers)
 Better tools for selecting hyperparameters with transductive estimators
     Grid search and cross validation are not applicable to most clustering tasks. Stability-based selection is more relevant.
-
 Better logging
 	* TODO
-
 Better support for manual and automatic pipeline building
-	* Estimator tags for declaring capabilities
     * Easier way to construct complex pipelines
     * provide search ranges for common estimators??
 
