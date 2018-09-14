@@ -100,6 +100,7 @@ Subpackage-specific goals
     * ?kmeans variants for non-Euclidean distances, if we can show these have benefits beyond hierarchical clustering.
 ``sklearn.ensemble``
     * a stacking implementation
+    * a binned feature histogram based and thread parallel implementation of decision trees to compete with the performance of state of the art gradient boosting like LightGBM.
 ``sklearn.model_selection``
     * multi-metric scoring is slow
     * perhaps we want to be able to get back more than multiple metrics
