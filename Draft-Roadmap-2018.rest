@@ -80,7 +80,7 @@ Improved tracking of fitting
     * Verbose is not very friendly and should use a standard logging library
     * Callbacks or a similar system would facilitate logging and early stopping
 Allow fine-grained parallelism in cython
-	* TODO
+	* Now that we do not use fork-based multiprocessing in joblib anymore it's possible to use the prange / openmp thread management which makes it possible to have very efficient thread-based parallelism at the Cython level. Example with K-Means: https://github.com/scikit-learn/scikit-learn/pull/11950
 Better support for manual and automatic pipeline building
     * Easier way to construct complex pipelines
     * provide search ranges for common estimators??
