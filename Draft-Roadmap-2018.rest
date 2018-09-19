@@ -74,6 +74,7 @@ Better interfaces for interactive development
 Improved tools for model diagnostics and basic inference
     * partial dependence plots
     * alternative feature importances implementations (e.g. methods or wrappers)
+    * better ways to handle validation sets when fitting
 Better tools for selecting hyperparameters with transductive estimators
     Grid search and cross validation are not applicable to most clustering tasks. Stability-based selection is more relevant.
 Improved tracking of fitting
