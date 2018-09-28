@@ -108,7 +108,7 @@ Subpackage-specific goals
     * perhaps we want to be able to get back more than multiple metrics
     * the handling of random states in CV splitters is a poor design and contradicts the validation of similar parameters in estimators.
     * exploit warm-starting and path algorithms so the benefits of EstimatorCV objects can be accessed via GridSearchCV and used in Pipelines.
-	* Redundant computations in pipelines should be avoided (related to point above)
+    * Redundant computations in pipelines should be avoided (related to point above)
 ``sklearn.neighbors``
     * Ability to substitute a custom/approximate/precomputed nearest neighbors implementation for ours in all/most contexts that nearest neighbors are used for learning.
 ``sklearn.pipeline``
