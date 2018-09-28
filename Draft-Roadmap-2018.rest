@@ -91,8 +91,8 @@ Better support for manual and automatic pipeline building
     * provide search ranges for common estimators??
     * cf. `searchgrid <http://searchgrid.rtfd.io/>`_
 Support for working with pre-trained models
-    * Estimator "freezing"
-??Backwards-compatible de/serialization of some estimators
+    * Estimator "freezing". In particular right now it's impossible to clone a CalibratedClassifierCV with ``prefit``.
+Backwards-compatible de/serialization of some estimators
     Currently serialization (with pickle) breaks across versions. While we may not be able to get around other limitations of pickle re security etc, it would be great to offer cross-version safety from version 1.0.
 
 Subpackage-specific goals
