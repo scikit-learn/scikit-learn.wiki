@@ -63,7 +63,7 @@ Passing around information that is not (X, y)
         * We have problems getting the full set of classes to all components when the data is split/sampled.
         * We have no way to handle a mixture of categorical and continuous targets.
 Make it easier for external users to write Scikit-learn-compatible components
-    * More flexible estimator checks that do not select by estimator name `#6599 <https://github.com/scikit-learn/scikit-learn/issues/6599>`_
+    * More flexible estimator checks that do not select by estimator name `#6599 <https://github.com/scikit-learn/scikit-learn/issues/6599>`_ `#6715 <https://github.com/scikit-learn/scikit-learn/issues/6715>`_
     * Example of how to develop a meta-estimator
     * More self-sufficient running of scikit-learn-contrib or a similar resource
 Support resampling and sample reduction
