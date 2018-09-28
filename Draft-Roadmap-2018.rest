@@ -34,7 +34,7 @@ Architectural / general goals
 ==================================================
 
 Everything in sklearn should conform to our API contract
-    ``Pipeline`` and ``FeatureUnion`` modify their input parameters in ``fit``. Fixing this requires making sure we have a good grasp of their use cases to make sure all current functionality is maintained.
+    ``Pipeline`` and ``FeatureUnion`` modify their input parameters in ``fit``. Fixing this requires making sure we have a good grasp of their use cases to make sure all current functionality is maintained. `#8157 <https://github.com/scikit-learn/scikit-learn/issues/8157>`_
 Improved handling of Pandas DataFrames and SparseDataFrames
     * document current handling
     * column reordering issue
@@ -91,7 +91,7 @@ Better support for manual and automatic pipeline building
     * provide search ranges for common estimators??
     * cf. `searchgrid <http://searchgrid.rtfd.io/>`_
 Support for working with pre-trained models
-    * Estimator "freezing". In particular right now it's impossible to clone a CalibratedClassifierCV with ``prefit``.
+    * Estimator "freezing". In particular right now it's impossible to clone a CalibratedClassifierCV with ``prefit``. `#8370 <https://github.com/scikit-learn/scikit-learn/issues/8370>`_.
 Backwards-compatible de/serialization of some estimators
     Currently serialization (with pickle) breaks across versions. While we may not be able to get around other limitations of pickle re security etc, it would be great to offer cross-version safety from version 1.0.
 
