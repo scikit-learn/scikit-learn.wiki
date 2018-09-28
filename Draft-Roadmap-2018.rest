@@ -67,7 +67,8 @@ Make it easier for external users to write Scikit-learn-compatible components
     * Example of how to develop a meta-estimator
     * More self-sufficient running of scikit-learn-contrib or a similar resource
 Support resampling and sample reduction
-    TODO
+    * Allow subsampling of majority classes (in a pipeline?)
+    * Implement random forests with resampling?
 Better interfaces for interactive development
     * ``__repr__`` and HTML visualisations of estimators
     * Include plotting tools, not just as examples.
