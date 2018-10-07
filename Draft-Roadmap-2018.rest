@@ -82,7 +82,7 @@ Improved tools for model diagnostics and basic inference
 Better tools for selecting hyperparameters with transductive estimators
     Grid search and cross validation are not applicable to most clustering tasks. Stability-based selection is more relevant.
 Improved tracking of fitting
-    * Verbose is not very friendly and should use a standard logging library
+    * Verbose is not very friendly and should use a standard logging library (:issue:`6929`)
     * Callbacks or a similar system would facilitate logging and early stopping
 Use scipy BLAS Cython bindings
     * This will make it possible to get rid of our partial copy of suboptimal Atlas C-routines
