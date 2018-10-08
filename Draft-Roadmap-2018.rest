@@ -32,7 +32,7 @@ Scikit-learn remains very popular in practice for trying out canonical machine l
 * improve the ease for users to develop and publish external components
 * improve inter-operability with modern data science tools (e.g. Pandas, Dask) and infrastructures (e.g. distributed processing)
 
-Many of the more fine-grained goals can be found under the `API tag <https://github.com/scikit-learn/scikit-learn/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+label%3AAPI>` on the issue tracker.
+Many of the more fine-grained goals can be found under the `API tag <https://github.com/scikit-learn/scikit-learn/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+label%3AAPI>`_ on the issue tracker.
 
 Architectural / general goals
 ==================================================
