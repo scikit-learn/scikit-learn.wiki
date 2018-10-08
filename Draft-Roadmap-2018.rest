@@ -37,6 +37,8 @@ Many of the more fine-grained goals can be found under the `API tag <https://git
 Architectural / general goals
 ==================================================
 
+The list is numbered not as an indication of order of priority, but to make referring to specific points easiest. Please add points only at the end.
+
 #. Everything in sklearn should conform to our API contract
     ``Pipeline`` and ``FeatureUnion`` modify their input parameters in ``fit``. Fixing this requires making sure we have a good grasp of their use cases to make sure all current functionality is maintained. `#8157 <https://github.com/scikit-learn/scikit-learn/issues/8157>`_ `#7382 <https://github.com/scikit-learn/scikit-learn/issues/7382>`_
 #. Improved handling of Pandas DataFrames and SparseDataFrames
@@ -92,7 +94,7 @@ Architectural / general goals
     * https://github.com/scikit-learn/scikit-learn/issues/11638
 #. Allow fine-grained parallelism in cython
 	* Now that we do not use fork-based multiprocessing in joblib anymore it's possible to use the prange / openmp thread management which makes it possible to have very efficient thread-based parallelism at the Cython level. Example with K-Means: https://github.com/scikit-learn/scikit-learn/pull/11950
-Larger grain (across computers) parallelism
+#. Larger grain (across computers) parallelism
     * Joblib can now plug onto several backends, some of them can distribute the computation across computers
     * However, we want to stay high level in scikit-learn
 #. A way forward for more out of core
