@@ -90,6 +90,11 @@ Use scipy BLAS Cython bindings
     * https://github.com/scikit-learn/scikit-learn/issues/11638
 Allow fine-grained parallelism in cython
 	* Now that we do not use fork-based multiprocessing in joblib anymore it's possible to use the prange / openmp thread management which makes it possible to have very efficient thread-based parallelism at the Cython level. Example with K-Means: https://github.com/scikit-learn/scikit-learn/pull/11950
+Larger grain (across computers) parallelism
+    * Joblib can now plug onto several backends, some of them can distribute the computation across computers
+    * However, we want to stay high level in scikit-learn
+A way forward for more out of core
+    * Dask enables easy out-of-core computation. While the dask model probably cannot be adaptable to all machine-learning algorithms, most machine learning is on smaller data than ETL, hence we can maybe adapt to very large scale while supporting only a fraction of the patterns.
 Better support for manual and automatic pipeline building
     * Easier way to construct complex pipelines and valid search spaces `#7608 <https://github.com/scikit-learn/scikit-learn/issues/7608>`_ `#5082 <https://github.com/scikit-learn/scikit-learn/issues/5082>`_ `#8243 <https://github.com/scikit-learn/scikit-learn/issues/8243>`_
     * provide search ranges for common estimators??
