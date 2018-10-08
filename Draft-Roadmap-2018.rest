@@ -107,6 +107,8 @@ The list is numbered not as an indication of order of priority, but to make refe
     * Estimator "freezing". In particular right now it's impossible to clone a CalibratedClassifierCV with ``prefit``. `#8370 <https://github.com/scikit-learn/scikit-learn/issues/8370>`_. `#6451 <https://github.com/scikit-learn/scikit-learn/issues/6451>`_
 #. Backwards-compatible de/serialization of some estimators
     Currently serialization (with pickle) breaks across versions. While we may not be able to get around other limitations of pickle re security etc, it would be great to offer cross-version safety from version 1.0.
+#. More didactic documentation
+    As more and more options have been added to scikit-learn. As a result the documentation is crowded which makes it hard for beginners to get the big picture. Some work could be done in prioritizing the information.
 
 Subpackage-specific goals
 ==================================================
