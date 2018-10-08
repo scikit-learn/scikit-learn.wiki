@@ -37,26 +37,26 @@ Many of the more fine-grained goals can be found under the `API tag <https://git
 Architectural / general goals
 ==================================================
 
-Everything in sklearn should conform to our API contract
+#. Everything in sklearn should conform to our API contract
     ``Pipeline`` and ``FeatureUnion`` modify their input parameters in ``fit``. Fixing this requires making sure we have a good grasp of their use cases to make sure all current functionality is maintained. `#8157 <https://github.com/scikit-learn/scikit-learn/issues/8157>`_ `#7382 <https://github.com/scikit-learn/scikit-learn/issues/7382>`_
-Improved handling of Pandas DataFrames and SparseDataFrames
+#. Improved handling of Pandas DataFrames and SparseDataFrames
     * document current handling
     * column reordering issue `#7242 <https://github.com/scikit-learn/scikit-learn/issues/7242>`_
     * avoiding unnecessary conversion to ndarray
     * returning DataFrames from transformers `#5523 <https://github.com/scikit-learn/scikit-learn/issues/5523>`_
     * getting DataFrames from dataset loaders
     * Sparse currently not considered
-Improved handling of categorical features
+#. Improved handling of categorical features
     * In trees `#4899 <https://github.com/scikit-learn/scikit-learn/issues/4899>`_
     * In dataset loaders
     * ?
-Improved handling of missing data
+#. Improved handling of missing data
     * Making sure meta-estimators are lenient towards missing data
     * Non-trivial imputers
     * Learners directly handling missing data
     * An amputation sample generator to make parts of a dataset go missing
     * Handling mixtures of categorical and continuous variables
-Passing around information that is not (X, y)
+#. Passing around information that is not (X, y)
     Sample properties
         * We need to be able to pass sample weights to scorers in cross validation.
         * We should have standard/generalised ways of passing sample-wise properties around in meta-estimators. `#4497 <https://github.com/scikit-learn/scikit-learn/issues/4497>`_ `#7646 <https://github.com/scikit-learn/scikit-learn/issues/7646>`_
@@ -66,44 +66,44 @@ Passing around information that is not (X, y)
     Target information
         * We have problems getting the full set of classes to all components when the data is split/sampled. `#6231 <https://github.com/scikit-learn/scikit-learn/issues/6231>`_ `#8100 <https://github.com/scikit-learn/scikit-learn/issues/8100>`_
         * We have no way to handle a mixture of categorical and continuous targets.
-Make it easier for external users to write Scikit-learn-compatible components
+#. Make it easier for external users to write Scikit-learn-compatible components
     * More flexible estimator checks that do not select by estimator name `#6599 <https://github.com/scikit-learn/scikit-learn/issues/6599>`_ `#6715 <https://github.com/scikit-learn/scikit-learn/issues/6715>`_ `#6599 <https://github.com/scikit-learn/scikit-learn/issues/6599>`_
     * Example of how to develop a meta-estimator
     * More self-sufficient running of scikit-learn-contrib or a similar resource
-Support resampling and sample reduction
+#. Support resampling and sample reduction
     * Allow subsampling of majority classes (in a pipeline?) `#3855 <https://github.com/scikit-learn/scikit-learn/issues/3855>`_
     * Implement random forests with resampling `#8732 <https://github.com/scikit-learn/scikit-learn/issues/8732>`_
-Better interfaces for interactive development
+#. Better interfaces for interactive development
     * ``__repr__`` and HTML visualisations of estimators `#6323 <https://github.com/scikit-learn/scikit-learn/issues/6323>`_
     * Include plotting tools, not just as examples. `#9173 <https://github.com/scikit-learn/scikit-learn/issues/9173>`_
-Improved tools for model diagnostics and basic inference
+#. Improved tools for model diagnostics and basic inference
     * partial dependence plots `#5653 <https://github.com/scikit-learn/scikit-learn/issues/5653>`_
     * alternative feature importances implementations (e.g. methods or wrappers)
     * better ways to handle validation sets when fitting
     * better ways to find thresholds / create decision rules `#8614 <https://github.com/scikit-learn/scikit-learn/issues/8614>`_
-Better tools for selecting hyperparameters with transductive estimators
+#. Better tools for selecting hyperparameters with transductive estimators
     Grid search and cross validation are not applicable to most clustering tasks. Stability-based selection is more relevant.
-Improved tracking of fitting
+#. Improved tracking of fitting
     * Verbose is not very friendly and should use a standard logging library (:issue:`6929`)
     * Callbacks or a similar system would facilitate logging and early stopping
-Use scipy BLAS Cython bindings
+#. Use scipy BLAS Cython bindings
     * This will make it possible to get rid of our partial copy of suboptimal Atlas C-routines
     * This should speed up the Windows and Linux wheels
     * https://github.com/scikit-learn/scikit-learn/issues/11638
-Allow fine-grained parallelism in cython
+#. Allow fine-grained parallelism in cython
 	* Now that we do not use fork-based multiprocessing in joblib anymore it's possible to use the prange / openmp thread management which makes it possible to have very efficient thread-based parallelism at the Cython level. Example with K-Means: https://github.com/scikit-learn/scikit-learn/pull/11950
 Larger grain (across computers) parallelism
     * Joblib can now plug onto several backends, some of them can distribute the computation across computers
     * However, we want to stay high level in scikit-learn
-A way forward for more out of core
+#. A way forward for more out of core
     * Dask enables easy out-of-core computation. While the dask model probably cannot be adaptable to all machine-learning algorithms, most machine learning is on smaller data than ETL, hence we can maybe adapt to very large scale while supporting only a fraction of the patterns.
-Better support for manual and automatic pipeline building
+#. Better support for manual and automatic pipeline building
     * Easier way to construct complex pipelines and valid search spaces `#7608 <https://github.com/scikit-learn/scikit-learn/issues/7608>`_ `#5082 <https://github.com/scikit-learn/scikit-learn/issues/5082>`_ `#8243 <https://github.com/scikit-learn/scikit-learn/issues/8243>`_
     * provide search ranges for common estimators??
     * cf. `searchgrid <http://searchgrid.rtfd.io/>`_ 
-Support for working with pre-trained models
+#. Support for working with pre-trained models
     * Estimator "freezing". In particular right now it's impossible to clone a CalibratedClassifierCV with ``prefit``. `#8370 <https://github.com/scikit-learn/scikit-learn/issues/8370>`_. `#6451 <https://github.com/scikit-learn/scikit-learn/issues/6451>`_
-Backwards-compatible de/serialization of some estimators
+#. Backwards-compatible de/serialization of some estimators
     Currently serialization (with pickle) breaks across versions. While we may not be able to get around other limitations of pickle re security etc, it would be great to offer cross-version safety from version 1.0.
 
 Subpackage-specific goals
