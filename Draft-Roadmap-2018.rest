@@ -70,7 +70,7 @@ The list is numbered not as an indication of order of priority, but to make refe
         * We have problems getting the full set of classes to all components when the data is split/sampled. `#6231 <https://github.com/scikit-learn/scikit-learn/issues/6231>`_ `#8100 <https://github.com/scikit-learn/scikit-learn/issues/8100>`_
         * We have no way to handle a mixture of categorical and continuous targets.
 #. Make it easier for external users to write Scikit-learn-compatible components
-    * More flexible estimator checks that do not select by estimator name `#6599 <https://github.com/scikit-learn/scikit-learn/issues/6599>`_ `#6715 <https://github.com/scikit-learn/scikit-learn/issues/6715>`_ `#6599 <https://github.com/scikit-learn/scikit-learn/issues/6599>`_
+    * More flexible estimator checks that do not select by estimator name `#6599 <https://github.com/scikit-learn/scikit-learn/issues/6599>`_ `#6715 <https://github.com/scikit-learn/scikit-learn/issues/6715>`_
     * Example of how to develop a meta-estimator
     * More self-sufficient running of scikit-learn-contrib or a similar resource
 #. Support resampling and sample reduction
@@ -87,14 +87,14 @@ The list is numbered not as an indication of order of priority, but to make refe
 #. Better tools for selecting hyperparameters with transductive estimators
     Grid search and cross validation are not applicable to most clustering tasks. Stability-based selection is more relevant.
 #. Improved tracking of fitting
-    * Verbose is not very friendly and should use a standard logging library (:issue:`6929`)
+    * Verbose is not very friendly and should use a standard logging library `#6929 <https://github.com/scikit-learn/scikit-learn/issues/6929>`_
     * Callbacks or a similar system would facilitate logging and early stopping
 #. Use scipy BLAS Cython bindings
     * This will make it possible to get rid of our partial copy of suboptimal Atlas C-routines
     * This should speed up the Windows and Linux wheels
-    * https://github.com/scikit-learn/scikit-learn/issues/11638
+    * `#11638 <https://github.com/scikit-learn/scikit-learn/issues/11638>`_
 #. Allow fine-grained parallelism in cython
-	* Now that we do not use fork-based multiprocessing in joblib anymore it's possible to use the prange / openmp thread management which makes it possible to have very efficient thread-based parallelism at the Cython level. Example with K-Means: https://github.com/scikit-learn/scikit-learn/pull/11950
+	* Now that we do not use fork-based multiprocessing in joblib anymore it's possible to use the prange / openmp thread management which makes it possible to have very efficient thread-based parallelism at the Cython level. Example with K-Means: `#11950 <https://github.com/scikit-learn/scikit-learn/issues/11950>`_
 #. Larger grain (across computers) parallelism
     * Joblib can now plug onto several backends, some of them can distribute the computation across computers
     * However, we want to stay high level in scikit-learn
