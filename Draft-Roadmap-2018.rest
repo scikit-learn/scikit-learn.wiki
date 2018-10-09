@@ -109,20 +109,18 @@ The list is numbered not as an indication of order of priority, but to make refe
 #. Backwards-compatible de/serialization of some estimators
     Currently serialization (with pickle) breaks across versions. While we may not be able to get around other limitations of pickle re security etc, it would be great to offer cross-version safety from version 1.0.
     Note: Gael and Olivier think that this can cause heavy maintenance burden and we should manage the trade-offs. A possible alternative is presented in the following point.
-
 #. Documentation and tooling for model lifecycle management
-
-    Document good practices for model deployments and lifecycle: before deploying a model: snapshot the code versions (numpy, scipy, scikit-learn, custom code repo), the training script and an alias on how to retrieve historical training data + snapshot a copy of a small validation set + snapshot of the predictions (predict probas for classifier) on that validation set.
+    * Document good practices for model deployments and lifecycle: before deploying a model: snapshot the code versions (numpy, scipy, scikit-learn, custom code repo), the training script and an alias on how to retrieve historical training data + snapshot a copy of a small validation set + snapshot of the predictions (predict probas for classifier) on that validation set.
  
-    Document and tools to make it easy to manage upgrade of scikit-learn versions:
+    * Document and tools to make it easy to manage upgrade of scikit-learn versions:
         - Try to load the old pickle, if it works, use the validation set prediction snapshot to detect that the serialized model still behave the same;
         - If joblib.load / pickle.load not work, use the versioned control training script + historical training set to retrain the model and use the validation set prediction snapshot to assert that it is possible to recover the previous predictive performance: if this is not the case there is probably a bug in scikit-learn that needs to be reported.
  
     (Optional) Improve scikit-learn common tests suite to make sure that (at least for frequently used) models have stable predictions across-versions (to be discussed);
  
-    Extend documentation to mention how to deploy models in Python-free environments for instance: https://github.com/onnx/onnxmltools and use the above best practices to assess predictive consistency between scikit-learn and onnx prediction functions on validation set.
+    * Extend documentation to mention how to deploy models in Python-free environments for instance: https://github.com/onnx/onnxmltools and use the above best practices to assess predictive consistency between scikit-learn and onnx prediction functions on validation set.
 
-    Document good practices to detect temporal distribution drift for deployed model and good practices for re-training on fresh data without causing catastrophic predictive performance regressions.
+    * Document good practices to detect temporal distribution drift for deployed model and good practices for re-training on fresh data without causing catastrophic predictive performance regressions.
 
 #. More didactic documentation
     As more and more options have been added to scikit-learn. As a result the documentation is crowded which makes it hard for beginners to get the big picture. Some work could be done in prioritizing the information.
