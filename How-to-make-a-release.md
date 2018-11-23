@@ -44,7 +44,7 @@
 
   * untar and test it
 
-  * Upload both the tarball and the wheel packages to PyPi with ``python setup.py upload_all`` (you might need to ``python setup.py register`` first)
+  * Upload both the tarball and the wheel packages to PyPi with ``twine upload dist/*``
   
   * hide the old version on the PyPi website
 
