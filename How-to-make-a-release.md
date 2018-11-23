@@ -1,3 +1,5 @@
+**Edit**: the official matainer's documentation is now hosted at: https://scikit-learn.org/dev/developers/maintainer.html
+
   * Write the changelog (doc/whats_new.rst). Commit counts can be generated using
        ``git log <last_release>.. | git shortlog -s -n`` for sorting by commits or ``git log ..HEAD | git shortlog  -s | cut -c 8-`` for sorting by names (and not showing commit counts). To unify for pasting use
 ``git shortlog -ns <last_release>.. |  cut -c 8- | sort | tr '\n' ',' | sed "s/\,/\, /g"``
