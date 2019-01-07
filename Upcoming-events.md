@@ -20,6 +20,7 @@ Indicate your expertise level, if you need funding for travel or accommodation a
 
 - Gaël Varoquaux, core developer, no funding needed
 - Guillaume Lemaitre, core developer, no funding needed
+- Adrin Jalali, core developer, needs (some) funding
 
 **Suggested tasks**
 
