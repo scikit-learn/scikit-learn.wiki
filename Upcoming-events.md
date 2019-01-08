@@ -22,6 +22,7 @@ Indicate your expertise level, if you need funding for travel or accommodation a
 - Guillaume Lemaitre, core developer, no funding needed
 - Adrin Jalali, core developer, needs (some) funding
 - Alex Gramfort, core developer, no funding needed
+- Roman Yurchak, core developer, no funding needed
 
 **Suggested tasks**
 
