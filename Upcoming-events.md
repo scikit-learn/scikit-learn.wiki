@@ -23,7 +23,7 @@ Indicate your expertise level, if you need funding for travel or accommodation a
 - Adrin Jalali, core developer, needs (some) funding
 - Alex Gramfort, core developer, no funding needed
 - Roman Yurchak, core developer, no funding needed
-- Joel Nothman, core developer, funding={time: funded by U Sydney, airfare: have been offered, accommodation: TBD}, work_on={sample and feature props, review}
+- Joel Nothman (at least until 28 Feb), core developer, funding={time: funded by U Sydney, airfare: have been offered, accommodation: TBD}, work_on={sample and feature props, review}
 - Joan Massich, contributor, no funding needed
 
 **Suggested tasks**
