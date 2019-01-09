@@ -28,6 +28,7 @@ Indicate your expertise level, if you need funding for travel or accommodation a
 - Joris Van den Bossche, core developer, no funding needed
 - Andreas Mueller, core developer, no funding needed, working on governance finalization, SLEP process, SLEP reviewing, Roadmap
 - Nicolas Hug, contributor, no funding needed
+- Thomas Fan, contributor, needs funding
 
 **Suggested tasks**
 
