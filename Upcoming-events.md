@@ -26,6 +26,7 @@ Indicate your expertise level, if you need funding for travel or accommodation a
 - Joel Nothman (at least until 28 Feb), core developer, funding={time: funded by U Sydney, airfare: have been offered, accommodation: TBD}, work_on={sample and feature props, review}
 - Joan Massich, contributor, no funding needed
 - Joris Van den Bossche, core developer, no funding needed
+- Andreas Mueller, core developer, no funding needed
 
 **Suggested tasks**
 
