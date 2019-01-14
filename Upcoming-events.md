@@ -31,6 +31,7 @@ Indicate your expertise level, if you need funding for travel or accommodation a
 - Thomas Fan, contributor, no funding needed
 - Nicolas Goix, contributor, no funding needed
 - Albert Thomas, contributor, no funding needed, might not be attending the whole week, merge PR #12827, refactor tests #10027, reviews
+- Christos Aridas, contributor, needs some funding, might not be attending the whole week, work on #3855, #8732, reviews
 
 **Suggested tasks**
 
