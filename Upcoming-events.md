@@ -34,7 +34,8 @@ Indicate your expertise level, if you need funding for travel or accommodation a
 - Christos Aridas, contributor, needs some funding, might not be attending the whole week, work on #3855, #8732, reviews
 - Jérémie du Boisberranger, contributor, no funding needed
 - Thomas Moreau, contributor, no funding needed
-- Pavel SORIANO, new contributor, no funding needed
+- Pavel Soriano, new contributor, no funding needed
+
 **Suggested tasks**
 
 * The most important tasks are to finish off pull requests, fix bugs and close issues. For this, it can be useful to look at tickets labeled 'easy': https://github.com/scikit-learn/scikit-learn/issues?page=2&q=is%3Aopen+label%3Aeasy
