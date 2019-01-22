@@ -35,6 +35,7 @@ Indicate your expertise level, if you need funding for travel or accommodation a
 - Jérémie du Boisberranger, contributor, no funding needed
 - Thomas Moreau, contributor, no funding needed
 - Pavel Soriano, new contributor, no funding needed
+- William de Vazelhes, contributor, no funding needed, PR #10058 in progress (metric learning)
 
 **Suggested tasks**
 
