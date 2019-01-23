@@ -8,7 +8,18 @@ We will be holding a sprint in Paris, 25 Feb to Mar 1st. Each day, the sprint wi
 
 **Location**
 
-TBD
+AXA REV
+7th floor
+Immeuble Java
+61 rue Mstislav Rostropovitch
+75017 Paris
+
+**Transport**
+
+* Metro line 13 (Brochant / Porte de Clichy)
+* RER C (Porte de Clichy)
+* Tram T3b
+* Transilien line L (Pont Cardinet)
 
 **Social event**
 
@@ -40,7 +51,7 @@ Indicate your expertise level, if you need funding for travel or accommodation a
 
 **Suggested tasks**
 
-* The most important tasks are to finish off pull requests, fix bugs and close issues. For this, it can be useful to look at tickets labeled 'easy': https://github.com/scikit-learn/scikit-learn/issues?page=2&q=is%3Aopen+label%3Aeasy
+* The most important tasks are to finish off pull requests, fix bugs and close issues. For this, it can be useful to look at tickets labelled 'easy': https://github.com/scikit-learn/scikit-learn/issues?page=2&q=is%3Aopen+label%3Aeasy
 
 **Welcoming new contributors**
 
