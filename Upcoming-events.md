@@ -8,11 +8,7 @@ We will be holding a sprint in Paris, 25 Feb to Mar 1st. Each day, the sprint wi
 
 **Location**
 
-AXA REV
-7th floor
-Immeuble Java
-61 rue Mstislav Rostropovitch
-75017 Paris
+AXA REV, 7th floor, Immeuble Java, 61 rue Mstislav Rostropovitch, 75017 Paris
 
 **Transport**
 
