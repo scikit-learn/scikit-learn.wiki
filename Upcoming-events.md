@@ -19,7 +19,8 @@ AXA REV, 7th floor, Immeuble Java, 61 rue Mstislav Rostropovitch, 75017 Paris
 
 **Social event**
 
-To be decided.
+* Monday 25 February: Breakfast at AXA with a short presentation (10 minutes) about `sckit-learn` and sprint objectives.
+* Friday 1 March: Aperitif at launch organised by AXA.
 
 **People present:**
 
