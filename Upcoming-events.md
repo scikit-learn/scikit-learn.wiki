@@ -46,7 +46,8 @@ Indicate your expertise level, if you need funding for travel or accommodation a
 - William de Vazelhes, contributor, no funding needed, PR #10058 in progress (metric learning)
 - Aurélien Bellet, contributor, no funding needed, will probably attend Mon-Tue, PR #8602 and #10058 (metric learning)
 - Romuald Menuet, new contributor, no funding needed
-- Olivier Grisel, core developer, no funding need.
+- Olivier Grisel, core developer, no funding need
+- Maria Telenczuk, new contributor, no funding needed.
 
 **Suggested tasks**
 
