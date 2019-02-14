@@ -50,6 +50,7 @@ Indicate your expertise level, if you need funding for travel or accommodation a
 - Maria Telenczuk, new contributor, no funding needed.
 - Bartosz Telenczuk, new contributor, no funding needed.
 - Ivan Panico, contributor, no funding needed.
+- Oliver Rausch, contributor, funding has been handled.
 
 **Suggested tasks**
 
