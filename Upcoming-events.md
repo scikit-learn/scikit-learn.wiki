@@ -49,6 +49,7 @@ Indicate your expertise level, if you need funding for travel or accommodation a
 - Olivier Grisel, core developer, no funding need
 - Maria Telenczuk, new contributor, no funding needed.
 - Bartosz Telenczuk, new contributor, no funding needed.
+- Ivan Panico, contributor, no funding needed.
 
 **Suggested tasks**
 
