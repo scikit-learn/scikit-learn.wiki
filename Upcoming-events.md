@@ -52,6 +52,8 @@ Indicate your expertise level, if you need funding for travel or accommodation a
 - Ivan Panico, contributor, no funding needed.
 - Oliver Rausch, contributor, funding has been handled.
 - Pierre Glaser, contributor, no funding needed.
+- Patricio Cerda, contributor, no funding needed (Online NMF).
+- Pierre Ablin, contributor, no funding needed (Online NMF).
 
 **Suggested tasks**
 
