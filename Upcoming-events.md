@@ -71,12 +71,12 @@ The sprint is a great time for new contributors to become familiar with the proj
 | 14:00  | OPTICS? ARM?  | (logreg) tol/convergence | fit_transform     | search spaces   | beers?               |
 
 ### Explanation / issues:
-Freezing:
-convergence:
-get_feature_names: (includes pipeline slicing because reasons)
-fit_transform: (included imbalance learn interface discussion maybe)
-search spaces: (related to configspace and searchgrid)
-efficient grid-search: (should this include avoiding recomputation of preprocessing steps as well as the warm start logic? - our caching right now is not great and daskML does much better...
+* Freezing:
+* convergence:
+* get_feature_names: (includes pipeline slicing because reasons)
+* fit_transform: (included imbalance learn interface discussion maybe)
+* search spaces: (related to configspace and searchgrid)
+* efficient grid-search: (should this include avoiding recomputation of preprocessing steps as well as the warm start logic? - our caching right now is not great and daskML does much better...
 
 _____
 
