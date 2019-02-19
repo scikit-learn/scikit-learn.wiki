@@ -65,10 +65,18 @@ Indicate your expertise level, if you need funding for travel or accommodation a
 The sprint is a great time for new contributors to become familiar with the project. We welcome newcomers. Please be sure to read the contributing section of the documentation http://scikit-learn.org/dev/developers/contributing.html, and to have a development environment ready in which you can install scikit-learn from scratch, build it, and use git to push changes to github.
 
 ## Technical Discussions Schedule
-| Time   | Monday        | Tuesday                  | Wednesday     | Thursday      | Friday        |
-| -------| ------------- | ------------------------ | ------------- | ------------- | ------------- |
-| 10:00  | Welcome       | Freezing #9397           | get_feature_names |         | stuff         | stuff         |
-| 14:00  | OPTICS? ARM?  | (logreg) tol/convergence | stuff         | stuff         | stuff         |
+| Time   | Monday        | Tuesday                  | Wednesday         | Thursday        | Friday               |
+| -------| ------------- | ------------------------ | ----------------- | --------------- | -------------------- |
+| 10:00  | Welcome       | Freezing #9397           | get_feature_names | pandas handling | efficient GridSearch |
+| 14:00  | OPTICS? ARM?  | (logreg) tol/convergence | fit_transform     | search spaces   | beers?               |
+
+### Explanation / issues:
+Freezing:
+convergence:
+get_feature_names: (includes pipeline slicing because reasons)
+fit_transform: (included imbalance learn interface discussion maybe)
+search spaces: (related to configspace and searchgrid)
+efficient grid-search: (should this include avoiding recomputation of preprocessing steps as well as the warm start logic? - our caching right now is not great and daskML does much better...
 
 _____
 
