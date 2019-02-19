@@ -63,6 +63,13 @@ Indicate your expertise level, if you need funding for travel or accommodation a
 **Welcoming new contributors**
 
 The sprint is a great time for new contributors to become familiar with the project. We welcome newcomers. Please be sure to read the contributing section of the documentation http://scikit-learn.org/dev/developers/contributing.html, and to have a development environment ready in which you can install scikit-learn from scratch, build it, and use git to push changes to github.
+
+## Technical Discussions Schedule
+| Time   | Monday        | Tuesday       | Wednesday     | Thursday      | Friday        |
+| -------| ------------- | ------------- | ------------- | ------------- | ------------- |
+| 10:00  | Welcome       | stuff         | stuff         | stuff         | stuff         |
+| 14:00  | stuff         | stuff         | stuff         | stuff         | stuff         |
+
 _____
 
 [[Past sprints]]
