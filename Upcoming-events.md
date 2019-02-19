@@ -67,7 +67,7 @@ The sprint is a great time for new contributors to become familiar with the proj
 ## Technical Discussions Schedule
 | Time   | Monday        | Tuesday                  | Wednesday     | Thursday      | Friday        |
 | -------| ------------- | ------------------------ | ------------- | ------------- | ------------- |
-| 10:00  | Welcome       | Freezing #939            | get_feature_names |         | stuff         | stuff         |
+| 10:00  | Welcome       | Freezing #9397           | get_feature_names |         | stuff         | stuff         |
 | 14:00  | OPTICS? ARM?  | (logreg) tol/convergence | stuff         | stuff         | stuff         |
 
 _____
