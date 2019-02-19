@@ -67,8 +67,8 @@ The sprint is a great time for new contributors to become familiar with the proj
 ## Technical Discussions Schedule
 | Time   | Monday        | Tuesday                  | Wednesday         | Thursday        | Friday               |
 | -------| ------------- | ------------------------ | ----------------- | --------------- | -------------------- |
-| 10:00  | Welcome       | Freezing #9397           | get_feature_names | pandas handling | efficient GridSearch |
-| 14:00  | OPTICS? ARM?  | (logreg) tol/convergence | fit_transform     | search spaces   | beers?               |
+| 10:00  | Welcome       | (logreg) tol/convergence | get_feature_names | pandas handling | efficient GridSearch |
+| 14:00  | OPTICS? ARM?  | Freezing #9397           | fit_transform     | search spaces   | beers?               |
 
 ### Explanation / issues:
 * Freezing:
