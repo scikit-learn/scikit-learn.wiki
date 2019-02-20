@@ -31,7 +31,7 @@ Indicate your expertise level, if you need funding for travel or accommodation a
 - Adrin Jalali, core developer, needs (some) funding
 - Alex Gramfort, core developer, no funding needed
 - Roman Yurchak, core developer, no funding needed
-- Joel Nothman (at least until 28 Feb), core developer, funding={time: funded by U Sydney, airfare: have been offered, accommodation: TBD}, work_on={pandas issues, sample and feature props, review, too many things...}
+- Joel Nothman (until 28 Feb), core developer, funding={time: funded by U Sydney, airfare: have been offered, accommodation: TBD}, work_on={pandas issues, sample and feature props, review, too many things...}
 - Joan Massich, contributor, no funding needed
 - Joris Van den Bossche, core developer, no funding needed
 - Andreas Mueller, core developer, no funding needed, working on governance finalization, SLEP process, SLEP reviewing, Roadmap
