@@ -55,6 +55,7 @@ Indicate your expertise level, if you need funding for travel or accommodation a
 - Pierre Ablin, contributor, no funding needed (Online NMF).
 - Danilo Bzdok, no funding need (KNNImputer, AveragingRegressor, Added estimator checks for pandas object, FrequencyEncoder, Adding explained variances to sparse pca)
 - Sébastien Treguer, no funding needed. (joining if space available)
+- Assia Benbihi, new contributor, no funding needed.
 
 **Suggested tasks**
 
