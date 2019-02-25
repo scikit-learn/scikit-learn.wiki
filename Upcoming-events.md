@@ -78,6 +78,7 @@ Discussions to add on in spare time:
 
 * GLM support... poisson regression, quantile regression, etc.
 * Euclidean distances consistency and stability
+* Sample props (and feature props?) and their transformation
 
 ### Explanation / issues:
 * Freezing:
