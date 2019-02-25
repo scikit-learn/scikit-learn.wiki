@@ -77,7 +77,7 @@ The sprint is a great time for new contributors to become familiar with the proj
 Discussions to add on in spare time:
 
 * GLM support... poisson regression, quantile regression, etc.
-* Euclidian distances consistency and stability
+* Euclidean distances consistency and stability
 
 ### Explanation / issues:
 * Freezing:
