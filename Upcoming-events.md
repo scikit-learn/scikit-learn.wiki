@@ -59,6 +59,7 @@ Indicate your expertise level, if you need funding for travel or accommodation a
 - Sébastien Treguer, no funding needed. (joining if space available)
 - Assia Benbihi, new contributor, no funding needed.
 - Xavier Dupre, new contributor, no funding needed.
+- Samuel Ronsin, contributor, no funding needed.
 
 **Suggested tasks**
 
