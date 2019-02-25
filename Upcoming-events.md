@@ -74,6 +74,11 @@ The sprint is a great time for new contributors to become familiar with the proj
 | 10:00  | Welcome       | (logreg) tol/convergence | get_feature_names | pandas handling | efficient GridSearch |
 | 14:00  | OPTICS? ARM?  | Freezing #9397           | fit_transform     | search spaces   | beers?               |
 
+Discussions to add on in spare time:
+
+* GLM support... poisson regression, quantile regression, etc.
+* Euclidian distances consistency and stability
+
 ### Explanation / issues:
 * Freezing:
 * convergence:
