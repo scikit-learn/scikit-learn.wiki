@@ -81,6 +81,7 @@ Discussions to add on in spare time:
 * Euclidean distances consistency and stability
 * Sample props (and feature props?) and their transformation
 * contrib maintenance
+* keyword only arguments
 
 ### Explanation / issues:
 * Freezing:
