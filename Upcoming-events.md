@@ -82,6 +82,7 @@ Discussions to add on in spare time:
 * Sample props (and feature props?) and their transformation
 * contrib maintenance
 * keyword only arguments
+* pipeline slicing
 
 ### Explanation / issues:
 * Freezing:
