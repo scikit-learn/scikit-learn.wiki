@@ -60,7 +60,7 @@ Indicate your expertise level, if you need funding for travel or accommodation a
 - Assia Benbihi, new contributor, no funding needed.
 - Xavier Dupre, new contributor, no funding needed.
 - Samuel Ronsin, contributor, no funding needed.
-- Julien Jerphanion, contributor, no funding needed.
+- Julien Jerphanion, potentail new contributor, no funding needed.
 
 **Suggested tasks**
 
