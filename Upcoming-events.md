@@ -82,7 +82,7 @@ Discussions to add on in spare time:
 * ~~Euclidean distances consistency and stability~~
 * ~~Sample props (and feature props?) and their transformation~~
 * contrib maintenance (is this the right model? who maintains it? what clear criteria for acceptance?)
-* ~~keyword only arguments~~
+* keyword only arguments
 * ~~pipeline slicing~~
 * search spaces
 
