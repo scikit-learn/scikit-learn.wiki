@@ -79,11 +79,11 @@ The sprint is a great time for new contributors to become familiar with the proj
 Discussions to add on in spare time:
 
 * GLM support... poisson regression, quantile regression, etc.
-* Euclidean distances consistency and stability
-* Sample props (and feature props?) and their transformation
-* contrib maintenance
-* keyword only arguments
-* pipeline slicing
+* ~~Euclidean distances consistency and stability~~
+* ~~Sample props (and feature props?) and their transformation~~
+* contrib maintenance (is this the right model? who maintains it? what clear criteria for acceptance?)
+* ~~keyword only arguments~~
+* ~~pipeline slicing~~
 * search spaces
 
 ### Explanation / issues:
