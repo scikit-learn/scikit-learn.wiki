@@ -74,7 +74,7 @@ The sprint is a great time for new contributors to become familiar with the proj
 | Time   | Monday        | Tuesday                  | Wednesday         | Thursday        | Friday               |
 | -------| ------------- | ------------------------ | ----------------- | --------------- | -------------------- |
 | 10:00  | Welcome       | (logreg) tol/convergence | get_feature_names | pandas handling | efficient GridSearch |
-| 16:00  | OPTICS? ARM?  | Freezing #9397           | fit_transform     | search spaces   | beers?               |
+| 16:00  | OPTICS? ARM?  | Freezing #9397           | fit_transform     | sample props    | beers?               |
 
 Discussions to add on in spare time:
 
@@ -84,6 +84,7 @@ Discussions to add on in spare time:
 * contrib maintenance
 * keyword only arguments
 * pipeline slicing
+* search spaces
 
 ### Explanation / issues:
 * Freezing:
