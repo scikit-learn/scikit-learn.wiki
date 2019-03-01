@@ -94,6 +94,9 @@ Discussions to add on in spare time:
 * search spaces: (related to configspace and searchgrid)
 * efficient grid-search: (should this include avoiding recomputation of preprocessing steps as well as the warm start logic? - our caching right now is not great and daskML does much better...
 
+### Meeting Minutes:
+* GridSearch/warm_start: https://docs.google.com/document/d/17aYRi4rfi7KxQnD20NJInhKpELjmjmz8gT6EAdgHGCg/edit?ts=5c7915ad
+
 _____
 
 [[Past sprints]]
