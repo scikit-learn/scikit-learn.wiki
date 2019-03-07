@@ -96,6 +96,9 @@ Discussions to add on in spare time:
 
 ### Meeting Minutes:
 * GridSearch/warm_start: https://docs.google.com/document/d/17aYRi4rfi7KxQnD20NJInhKpELjmjmz8gT6EAdgHGCg/edit?ts=5c7915ad
+* Pipeline slicing: https://github.com/scikit-learn/scikit-learn/pull/2568
+* Feature names: https://github.com/scikit-learn/scikit-learn/pull/13307
+* Resampler API: https://github.com/scikit-learn/enhancement_proposals/pull/15
 
 _____
 
