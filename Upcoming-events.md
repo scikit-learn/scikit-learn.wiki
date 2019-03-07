@@ -99,7 +99,7 @@ Discussions to add on in spare time:
 * Pipeline slicing: https://github.com/scikit-learn/scikit-learn/pull/2568
 * Feature names: https://github.com/scikit-learn/scikit-learn/pull/13307
 * Resampler API: https://github.com/scikit-learn/enhancement_proposals/pull/15
-
+* Sample properties: https://github.com/scikit-learn/enhancement_proposals/pull/16
 _____
 
 [[Past sprints]]
