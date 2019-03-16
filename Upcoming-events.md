@@ -100,6 +100,7 @@ Discussions to add on in spare time:
 * Feature names: https://github.com/scikit-learn/scikit-learn/pull/13307
 * Resampler API: https://github.com/scikit-learn/enhancement_proposals/pull/15
 * Sample properties: https://github.com/scikit-learn/enhancement_proposals/pull/16
+* Pandas discussion: https://hackmd.io/4szB-nytQiafWDE6sKf5-g#
 _____
 
 [[Past sprints]]
