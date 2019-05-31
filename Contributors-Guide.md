@@ -165,10 +165,7 @@ following rules before submitting a pull request:
    functionality is useful in practice and, if possible, compare it
    to other methods available in scikit-learn.
 
--  At least one paragraph of narrative documentation with links to
-````   references in the literature (with PDF links when possible) and
-   the example.
-````
+-  At least one paragraph of narrative documentation with links to references in the literature (with PDF links when possible) and the example.
 
 The documentation should also include expected time and space
 complexity of the algorithm and scalability, e.g. "this algorithm
