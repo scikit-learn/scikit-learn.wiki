@@ -1,6 +1,9 @@
 Welcome to the scikit-learn wiki
 =====================================
+
 `Homepage <http://scikit-learn.org>`_
+
+*Note that this wiki is not well maintained.* See also our main `developer documentation <https://scikit-learn.org/dev/developers/>`_.
 
 [[Sprint planning & Upcoming events | Upcoming events]]
 
