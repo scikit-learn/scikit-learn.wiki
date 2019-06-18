@@ -1,3 +1,5 @@
+*Note that this wiki is not well maintained.* See also our main `developer documentation <https://scikit-learn.org/dev/developers/>`_.
+
 **NOTE** : This contributors guide is a live draft for the PR [#3912](https://github.com/scikit-learn/scikit-learn/issues/3912)
 
 TODO
