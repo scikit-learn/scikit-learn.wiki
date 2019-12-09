@@ -1,5 +1,7 @@
 The Paris scikit-learn Sprint of the Decade will be held from January 28th to 31st 2020 at [Dataiku](https://www.dataiku.com/) offices, at 201 rue de Bercy, 75012 Paris.
 
+Please, check this page for update on the programme and logistics.
+
 ## Programme
 
 ### January 28th : Beginner Workshop
