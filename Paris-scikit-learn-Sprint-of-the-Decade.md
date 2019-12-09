@@ -29,4 +29,4 @@ Lunches will be provided.
 
 Please register [here](https://ec.europa.eu/eusurvey/runner/ParisSKLSprintJan2020).
 
-<!--Check the [list of Participants](https://ec.europa.eu/eusurvey/publication/ParisSKLSprintJan2020). -->
+Check the [list of Participants](https://ec.europa.eu/eusurvey/publication/ParisSKLSprintJan2020).
