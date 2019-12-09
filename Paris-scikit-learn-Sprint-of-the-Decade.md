@@ -24,4 +24,5 @@ The number of participants is limited to 30 for the workshop and the Sprint.
 You may choose to participate to the workshop or the Sprint or both.
 
 Please register [here](https://ec.europa.eu/eusurvey/runner/ParisSKLSprintJan2020).
+
 Check the [list of Participants](https://ec.europa.eu/eusurvey/publication/ParisSKLSprintJan2020).
