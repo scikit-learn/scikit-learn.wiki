@@ -2,7 +2,7 @@ The Paris scikit-learn Sprint of the Decade will be held from January 28th to 31
 
 ## Programme
 
-### January 28th : Beginners Workshop
+### January 28th : Beginner Workshop
 
 - installing a Python dev environment with VS Code + conda + git
 - installing C/C++ (fortran?) compilers to be able to build native extensions
