@@ -1,6 +1,3 @@
-Sprint @Paris - 25 Feb, 1 Mar 2019
-===================================
-
 We will be holding a sprint in Paris, 25 Feb to Mar 1st. Each day, the sprint will start at 9.30 am until 6.30 pm.
 
 Contact: Guillaume Lemaitre - +33761104782
