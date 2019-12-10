@@ -5,6 +5,7 @@ Please, check this page for update on the programme and logistics.
 ## Programme
 
 ### January 28th : Beginner Workshop
+(_from 9.30AM to 6PM_)
 
 - installing a Python dev environment with VS Code + conda + git
 - installing C/C++ (fortran?) compilers to be able to build native extensions
@@ -16,6 +17,7 @@ Please, check this page for update on the programme and logistics.
 - optional: quick intro to Cython
 
 ### January 29th to 31st : scikit-learn Sprint
+(_from 9.30AM to 6PM_)
 
 Sprint attendants are expected to be familiar with the workshop topics.
 
