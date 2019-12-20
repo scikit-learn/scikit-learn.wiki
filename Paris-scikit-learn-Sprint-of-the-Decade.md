@@ -29,6 +29,6 @@ You may choose to participate to the workshop or the Sprint or both.
 
 Lunches will be provided.
 
-Please register [here](https://ec.europa.eu/eusurvey/runner/ParisSKLSprintJan2020).
+<del>Please register here</del> (sold out!).
 
 Check the [list of Participants](https://ec.europa.eu/eusurvey/publication/ParisSKLSprintJan2020): note that the list of Participants could take some time to update, please be patient... :) .
