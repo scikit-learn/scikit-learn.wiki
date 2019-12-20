@@ -22,3 +22,5 @@ Please, check this page for update on the programme and logistics.
 Sprint attendants are expected to be familiar with the workshop topics.
 
 ## Registration are closed.
+
+Check the list of [registered people](https://ec.europa.eu/eusurvey/publication/ParisSKLSprintJan2020)
