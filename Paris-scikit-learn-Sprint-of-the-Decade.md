@@ -21,14 +21,4 @@ Please, check this page for update on the programme and logistics.
 
 Sprint attendants are expected to be familiar with the workshop topics.
 
-## Registration
-
-The number of participants is limited to 30 for the workshop and the Sprint.
-
-You may choose to participate to the workshop or the Sprint or both.
-
-Lunches will be provided.
-
-<del>Please register here</del> (sold out!).
-
-Check the [list of Participants](https://ec.europa.eu/eusurvey/publication/ParisSKLSprintJan2020): note that the list of Participants could take some time to update, please be patient... :) .
+## Registration are closed.
