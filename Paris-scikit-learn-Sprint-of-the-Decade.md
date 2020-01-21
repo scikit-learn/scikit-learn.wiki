@@ -20,6 +20,9 @@ Please, check this page for update on the programme and logistics.
 (_from 9.30AM to 6PM_)
 
 Sprint attendants are expected to be familiar with the workshop topics.
+In order to prepare your participation check
+- the scikit-learn [installation instruction](https://scikit-learn.org/stable/developers/advanced_installation.html#building-from-source) 
+- the [contributing guidelines](https://scikit-learn.org/stable/developers/contributing.html)
 
 ## Registration are closed.
 
