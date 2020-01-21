@@ -21,7 +21,7 @@ Please, check this page for update on the programme and logistics.
 
 Sprint attendants are expected to be familiar with the workshop topics.
 
-In order to prepare your participation check
+In order to prepare your participation please check
 - the scikit-learn [installation instruction](https://scikit-learn.org/stable/developers/advanced_installation.html#building-from-source) 
 - the [contributing guidelines](https://scikit-learn.org/stable/developers/contributing.html)
 
