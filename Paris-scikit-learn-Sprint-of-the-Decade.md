@@ -17,6 +17,8 @@ For Windows systems only:
 * [git bash](https://git-scm.com/download/win)
 * [VS buildtools for Windows](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=BuildTools)
 
+#### [Resources](https://github.com/scikit-learn-inria-fondation/ParisSprintJanuary2020/blob/master/workshop.md)
+
 #### Topics
 - installing a Python dev environment with VS Code + conda + git
 - installing C/C++ compilers to be able to build native extensions
@@ -35,6 +37,7 @@ Sprint attendants are expected to be familiar with the workshop topics.
 In order to prepare your participation please check
 - the scikit-learn [installation instruction](https://scikit-learn.org/stable/developers/advanced_installation.html#building-from-source) 
 - the [contributing guidelines](https://scikit-learn.org/stable/developers/contributing.html)
+- a list of [suitable issues](https://github.com/scikit-learn-inria-fondation/ParisSprintJanuary2020/projects/1) for the sprint.
 
 ## Registration are closed.
 
