@@ -7,8 +7,6 @@ Welcome to the scikit-learn wiki
 
 [[Sprint planning & Upcoming events | Upcoming events]]
 
-[[Third-party projects and code snippets]]
-
 Developer documentation
 -----------------------
 
