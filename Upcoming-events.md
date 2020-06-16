@@ -1,6 +1,9 @@
 ### [EuroPython2020 Sprint](https://wiki.python.org/moin/EuroPython2020/Sprints)
 _2020 July 25 - 26_
 
+### [Scipy2020 Sprint](https://www.scipy2020.scipy.org/sprints-schedule)
+_2020 July 11 - 12_
+
 ### [Data umbrella + NYC PyLadies Scikit-learn Sprint](https://sites.google.com/view/nyc-2020-scikit-sprint/home)
 _2020 June 6_
 
