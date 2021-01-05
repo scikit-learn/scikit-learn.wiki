@@ -2,6 +2,26 @@
 Past sprints
 ==================
 
+`EuroPython2020 Sprint <https://wiki.python.org/moin/EuroPython2020/Sprints>`_
+==============================================================================
+*2020 July 25 - 26*
+
+`Scipy2020 Sprint <https://www.scipy2020.scipy.org/sprints-schedule>`_
+=======================================================================
+*2020 July 11 - 12*
+
+`Data umbrella + NYC PyLadies Scikit-learn Sprint <https://sites.google.com/view/nyc-2020-scikit-sprint/home>`_
+================================================================================================================
+*2020 June 6*
+
+[[Paris scikit-learn Sprint of the Decade|Paris-scikit-learn-Sprint-of-the-Decade]]
+===================================================================================
+*2020 January 28 - 31*
+
+`WiMLDS Berlin 2020 Sprint <https://github.com/WiMLDS/berlin-2020-scikit-sprint>`_
+==================================================================================
+*2020 January 25*
+
 [[Sprint @Paris - 25 Feb, 1 Mar 2019|Paris-Sprint-25-Feb,-1-Mar-2019]]
 ======================================================================
 
