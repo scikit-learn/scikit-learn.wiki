@@ -5,6 +5,8 @@ Welcome to the scikit-learn wiki
 
 [[Sprint planning & Upcoming events | Upcoming events]]
 
+[[Triaging tips | Triaging tips]]
+
 Developer documentation
 -----------------------
 
