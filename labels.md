@@ -1,2 +1,32 @@
 ### Labels
 The list of labels that can be attached to issues or pull requests is available [here](https://github.com/scikit-learn/scikit-learn/labels).
+
+- Module labels: eg "[module:ensemble](https://github.com/scikit-learn/scikit-learn/labels/module%3Aensemble)".
+  They identify the scikit-learn module concerned by the issue or the pull request.
+  Pull requests are automatically labeled via a github action scanning the files modified by the pull request itself.
+  Issues cannot be easily automatically labeled, triagers can do that manually.
+  **Why they are useful?** For follow-up reasons, they can help to identify which modules are the most used or which are less
+  maintained (issues or pull requests systematically unanswered).
+  This is a very common approach in a number of other projects (numpy, scipy, matplotlib, ...)
+
+- Architecture labels: eg "[arch:arm](https://github.com/scikit-learn/scikit-learn/labels/arch%3Aarm)"... perhaps this could be
+  generalized (adding 32 and 64 bit?).
+  It identifies the architecture of the system where the issue has been experienced.
+
+- Breaking Change: Issue resolution would not be easily handled by the usual deprecation cycle. Those issues and pull requests
+  will be allowed only in major release changes. It is very likely to correspond to an "API Change" entry in the Changelog.
+
+- Type of change: those labels are useful to track the type of modification applied and will help the contributor in the creation
+  of the corresponding entry in the changelog.
+  - "New Feature": feature request issues are automatically labeled as "New Feature", pull request labeled as "New Feature" are
+    meant to be added to the changelog as "Major Feature" or "Feature". 
+  - "Performance": performance issues and correspondent pull requests meant to solve them. It should be applied manually and
+    merged pull request should be referred in the changelog as "Efficiency" entries.
+  - "Enhancement": miscellaneous improvements corresponding to an "Enhancement" entry in the changelog.
+  - "Bug": confirmed bug (something not working as expected), pull requests labeled as "Bug" should be referred in the changelog
+    as a "Fix".
+
+- Criticality level: those labels are quite difficult to assign.
+  - "Blocker": a bug or a feature that could block a release, should be fixed as soon as possible.
+  - "High Priority": high interesting feature or critical bug.
+  - "Low Priority": it could correspond to a "Won't fix" in other projects.
