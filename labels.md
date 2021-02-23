@@ -41,10 +41,12 @@ The list of labels that can be attached to issues or pull requests is available 
     should be modified **before** a pull request is proposed.
   - "Question": usage or general questions, good candidates for being moved to [discussions](https://github.com/scikit-learn/scikit-learn/discussions)
 
-- Difficulty level: ideally those labels do not suit to pull requests.
-  - "Easy": easy issues
+- Difficulty level: in principle those labels do not suit to pull requests. They are useful to give to the contributor an idea of the
+  requested knowledge to solve the issue.
+  - "Easy": easy issues, basic python knowledge requested, very well documented and straightforward way to solve them (linking to the
+    "how to solve" documentation in the answer to the issue will be really helpful). 
   - "Moderate": 
-  - "Hard"
+  - "Hard":
 
 - Criticality level: those labels are quite difficult to assign.
   - "Blocker": a bug or a feature that could block a release, should be fixed as soon as possible.
