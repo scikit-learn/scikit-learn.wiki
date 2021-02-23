@@ -5,15 +5,24 @@ The list of labels that can be attached to issues or pull requests is available 
   They identify the scikit-learn module concerned by the issue or the pull request.
   Pull requests are automatically labeled via a github action scanning the files modified by the pull request itself.
   Issues cannot be easily automatically labeled, triagers can do that manually.
+
   **Why they are useful?** For follow-up reasons, they can help to identify which modules are the most used or which are less
   maintained (issues or pull requests systematically unanswered).
   This is a very common approach in a number of other projects (numpy, scipy, matplotlib, ...)
+
+- "Documentation": issues or pull request related to the documentation. Issues open with the documentation template are automatically
+  labeled. Sometimes "Bug Triage" issues are in fact documentation issues.
+
+- "Build / CI": issues or pull requests related to the build of the library or the continuous integration process. The label is automatically
+  assigned via a github action when the title contains [CI].
+
+- "pypy": issues or pull requests related to [pypy](https://www.pypy.org/) python implementation.
 
 - Architecture labels: eg "[arch:arm](https://github.com/scikit-learn/scikit-learn/labels/arch%3Aarm)"... perhaps this could be
   generalized (adding 32 and 64 bit?).
   It identifies the architecture of the system where the issue has been experienced.
 
-- Breaking Change: Issue resolution would not be easily handled by the usual deprecation cycle. Those issues and pull requests
+- "Breaking Change": Issue resolution would not be easily handled by the usual deprecation cycle. Those issues and pull requests
   will be allowed only in major release changes. It is very likely to correspond to an "API Change" entry in the Changelog.
 
 - Type of change: those labels are useful to track the type of modification applied and will help the contributor in the creation
@@ -25,6 +34,9 @@ The list of labels that can be attached to issues or pull requests is available 
   - "Enhancement": miscellaneous improvements corresponding to an "Enhancement" entry in the changelog.
   - "Bug": confirmed bug (something not working as expected), pull requests labeled as "Bug" should be referred in the changelog
     as a "Fix".
+  - "Bug triage": this is the default label for issues open as bug, meaning that they need confirmation from the team. Ideally this label
+    should be modified **before** a pull request is proposed.
+  - "Question": usage or general questions, good candidates for being moved to [discussions](https://github.com/scikit-learn/scikit-learn/discussions)
 
 - Criticality level: those labels are quite difficult to assign.
   - "Blocker": a bug or a feature that could block a release, should be fixed as soon as possible.
