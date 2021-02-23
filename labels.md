@@ -22,6 +22,9 @@ The list of labels that can be attached to issues or pull requests is available 
   generalized (adding 32 and 64 bit?).
   It identifies the architecture of the system where the issue has been experienced.
 
+- "Large Scale": issues and pull requests related to large datasets. This kind of issues are difficult to reproduce, the contributor
+  willing to help should have access to significant computing resources.
+
 - "Breaking Change": Issue resolution would not be easily handled by the usual deprecation cycle. Those issues and pull requests
   will be allowed only in major release changes. It is very likely to correspond to an "API Change" entry in the Changelog.
 
@@ -37,6 +40,11 @@ The list of labels that can be attached to issues or pull requests is available 
   - "Bug triage": this is the default label for issues open as bug, meaning that they need confirmation from the team. Ideally this label
     should be modified **before** a pull request is proposed.
   - "Question": usage or general questions, good candidates for being moved to [discussions](https://github.com/scikit-learn/scikit-learn/discussions)
+
+- Difficulty level: ideally those labels do not suit to pull requests.
+  - "Easy": easy issues
+  - "Moderate": 
+  - "Hard"
 
 - Criticality level: those labels are quite difficult to assign.
   - "Blocker": a bug or a feature that could block a release, should be fixed as soon as possible.
