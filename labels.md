@@ -48,6 +48,13 @@ The list of labels that can be attached to issues or pull requests is available 
   - "Moderate": 
   - "Hard":
 
+- Need a contributor, community involvement: some issues are particularly suited to improve community engagement.
+  - "help wanted": external contributors are welcome to propose a pull request. Before assigning this label it is strongly suggested to
+    ask the users that opened the issue if they want to propose a pull request. 
+  - "good first issue": working on this kind of issue gives useful insights on the library and their solution is quite straightforward
+    and well documented 
+  - "sprint": when a [[sprint | Upcoming-events]] is planned some issues are reserved to tackled at the sprint
+
 - Criticality level: those labels are quite difficult to assign.
   - "Blocker": a bug or a feature that could block a release, should be fixed as soon as possible.
   - "High Priority": high interesting feature or critical bug.
