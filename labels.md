@@ -77,3 +77,4 @@ The list of labels that can be attached to issues or pull requests is available 
     - "Needs Work": the contributor is asked for consistent reworking of the pull request.
   - "Stalled": the contributor is no longer responding, the pull request is stalling.
   - "Superseded": the pull request has been superseded by another one.
+  - "No Changelog Needed": allows the changelog to be skipped for pull requests that do not need an entry in the what's new file.
