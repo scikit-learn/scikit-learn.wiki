@@ -37,7 +37,9 @@ The list of labels that can be attached to issues or pull requests is available 
     merged pull request should be referred in the change log as "Efficiency" entries.
   - "Enhancement": miscellaneous improvements corresponding to an "Enhancement" entry in the change log.
   - "Bug": confirmed bug (something not working as expected), pull requests labeled as "Bug" should be referred in the change log
-    as a "Fix".
+    as a "Fix". Also, sometime bugs can be detailed with the labels:
+    - "segfault": the bug produces a segmentation fault, ie memory access violation.
+    - "Regression": the bug has been introduced recently and was not present in an identified previous version.
   - "Bug triage": this is the default label for issues open as bug, meaning that they need confirmation from the team. Ideally this label
     should be modified **before** a pull request is proposed.
   - "Question": usage or general questions, good candidates for being moved to [discussions](https://github.com/scikit-learn/scikit-learn/discussions)
@@ -60,3 +62,7 @@ The list of labels that can be attached to issues or pull requests is available 
   - "Blocker": a bug or a feature that could block a release, should be fixed as soon as possible.
   - "High Priority": high interesting feature or critical bug.
   - "Low Priority": it could correspond to a "Won't fix" in other projects.
+
+- General discussions: those labels define general discussions among maintainers which can lead to open more specific issues.
+  - "API": discussions about the scikit-learn application programming interface.
+  - "RFC": request for comments about general propositions.
