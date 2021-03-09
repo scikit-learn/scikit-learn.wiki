@@ -68,10 +68,12 @@ The list of labels that can be attached to issues or pull requests is available 
   - "RFC": request for comments about general propositions.
 
 - Workflow labels:
-  - "Waiting for Reviewer":
-  - "Needs Decision":
-  - "Needs Response":
-  - "Needs Benchmarks":
-  - "Needs Work":
-  - "Stalled":
-  - "Superseded":
+  - Expected actions from maintainers:
+    - "Waiting for Reviewer": a pull request is awaiting for review since quite some time (~1 month?).
+    - "Needs Decision": there is no consensus among maintainers. They are expected to take a decision at some point.
+  - Expected actions from contributors or issue reporters:
+    - "Needs Response": the contributor or reporter is asked for clarifications since quite some time (~1 month?). 
+    - "Needs Benchmarks": the contributor is asked for benchmarking the proposed pull request.
+    - "Needs Work": the contributor is asked for consistent reworking of the pull request.
+  - "Stalled": the contributor is no longer responding, the pull request is stalling.
+  - "Superseded": the pull request has been superseded by another one.
