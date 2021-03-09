@@ -11,7 +11,8 @@ The list of labels that can be attached to issues or pull requests is available 
   This is a very common approach in a number of other projects (numpy, scipy, matplotlib, ...)
 
 - "Documentation": issues or pull request related to the documentation. Issues open with the documentation template are automatically
-  labeled. Sometimes "Bug Triage" issues are in fact documentation issues.
+  labeled. Sometimes "Bug Triage" issues are documentation issues and need to be manually relabeled after discussion. Pull requests opened
+  with titles containing [DOC] are automatically labeled as Documentation.
 
 - "Build / CI": issues or pull requests related to the build of the library or the continuous integration process. The label is automatically
   assigned via a github action when the title contains [CI].
@@ -29,13 +30,13 @@ The list of labels that can be attached to issues or pull requests is available 
   will be allowed only in major release changes. It is very likely to correspond to an "API Change" entry in the Changelog.
 
 - Type of change: those labels are useful to track the type of modification applied and will help the contributor in the creation
-  of the corresponding entry in the changelog.
+  of the corresponding entry in the change log.
   - "New Feature": feature request issues are automatically labeled as "New Feature", pull request labeled as "New Feature" are
-    meant to be added to the changelog as "Major Feature" or "Feature". 
+    meant to be added to the change log as "Major Feature" or "Feature". 
   - "Performance": performance issues and correspondent pull requests meant to solve them. It should be applied manually and
-    merged pull request should be referred in the changelog as "Efficiency" entries.
-  - "Enhancement": miscellaneous improvements corresponding to an "Enhancement" entry in the changelog.
-  - "Bug": confirmed bug (something not working as expected), pull requests labeled as "Bug" should be referred in the changelog
+    merged pull request should be referred in the change log as "Efficiency" entries.
+  - "Enhancement": miscellaneous improvements corresponding to an "Enhancement" entry in the change log.
+  - "Bug": confirmed bug (something not working as expected), pull requests labeled as "Bug" should be referred in the change log
     as a "Fix".
   - "Bug triage": this is the default label for issues open as bug, meaning that they need confirmation from the team. Ideally this label
     should be modified **before** a pull request is proposed.
@@ -45,15 +46,15 @@ The list of labels that can be attached to issues or pull requests is available 
   requested knowledge to solve the issue.
   - "Easy": easy issues, basic python knowledge requested, very well documented and straightforward way to solve them (linking to the
     "how to solve" documentation in the answer to the issue will be really helpful). 
-  - "Moderate": 
-  - "Hard":
+  - "Moderate": Moderate level of difficulty.
+  - "Hard": Hard level of difficulty.
 
 - Need a contributor, community involvement: some issues are particularly suited to improve community engagement.
   - "help wanted": external contributors are welcome to propose a pull request. Before assigning this label it is strongly suggested to
     ask the users that opened the issue if they want to propose a pull request. 
   - "good first issue": working on this kind of issue gives useful insights on the library and their solution is quite straightforward
     and well documented 
-  - "sprint": when a [[sprint | Upcoming-events]] is planned some issues are reserved to tackled at the sprint
+  - "sprint": when a [[sprint | Upcoming-events]] is planned some issues are reserved to be tackled at the sprint
 
 - Criticality level: those labels are quite difficult to assign.
   - "Blocker": a bug or a feature that could block a release, should be fixed as soon as possible.
