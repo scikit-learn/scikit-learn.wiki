@@ -66,3 +66,12 @@ The list of labels that can be attached to issues or pull requests is available 
 - General discussions: those labels define general discussions among maintainers which can lead to open more specific issues.
   - "API": discussions about the scikit-learn application programming interface.
   - "RFC": request for comments about general propositions.
+
+- Workflow labels:
+  - "Waiting for Reviewer":
+  - "Needs Decision":
+  - "Needs Response":
+  - "Needs Benchmarks":
+  - "Needs Work":
+  - "Stalled":
+  - "Superseded":
