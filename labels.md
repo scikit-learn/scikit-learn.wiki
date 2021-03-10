@@ -46,10 +46,9 @@ The list of labels that can be attached to issues or pull requests is available 
 
 - Difficulty level: in principle those labels do not suit to pull requests. They are useful to give to the contributor an idea of the
   requested knowledge to solve the issue.
-  - "Easy": easy issues, basic python knowledge requested, very well documented and straightforward way to solve them (linking to the
-    "how to solve" documentation in the answer to the issue will be really helpful). 
-  - "Moderate": Moderate level of difficulty.
-  - "Hard": Hard level of difficulty.
+  - "Easy": easy, well-defined issues, basic python knowledge requested, very well documented and straightforward way to solve them. Ideally, clear instructions should be given in the issue to help contributors. These can often be tagged as "good first issues". Before tagging an issue as easy, remember that "easy" doesn't mean the same thing for a casual contributor and for a maintainer: in doubt, be conservative and use "moderate".
+  - "Moderate": Moderate level of difficulty, for anything that requires some knowledge of our conventions and practices (e.g. deprecations, API conventions, etc.). Most issues will fall under the moderate category.
+  - "Hard": Hard level of difficulty, for issues that span a multiple areas or require expert knowledge.
 
 - Need a contributor, community involvement: some issues are particularly suited to improve community engagement.
   - "help wanted": external contributors are welcome to propose a pull request. Before assigning this label it is strongly suggested to
