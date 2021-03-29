@@ -40,5 +40,3 @@ In order to prepare your participation please check
 - a list of [suitable issues](https://github.com/scikit-learn-inria-fondation/ParisSprintJanuary2020/projects/1) for the sprint.
 
 ## Registration are closed.
-
-Check the list of [registered people](https://ec.europa.eu/eusurvey/publication/ParisSKLSprintJan2020)
