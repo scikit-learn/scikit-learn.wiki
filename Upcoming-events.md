@@ -1,5 +1,5 @@
-### [Data umbrella AFME Scikit-learn Sprint](https://afme2021.dataumbrella.org/)
-_2021 February 6_
+### [Data umbrella Latin America Scikit-learn Sprint](https://latam2021.dataumbrella.org/)
+_2021 June 26_
 
 ---
 
