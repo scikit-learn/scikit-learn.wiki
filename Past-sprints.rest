@@ -2,6 +2,10 @@
 Past sprints
 ==================
 
+`Data umbrella AFME Scikit-learn Sprint <https://afme2021.dataumbrella.org/>`_
+==============================================================================
+*2021 February 6*
+
 `EuroPython2020 Sprint <https://wiki.python.org/moin/EuroPython2020/Sprints>`_
 ==============================================================================
 *2020 July 25 - 26*
