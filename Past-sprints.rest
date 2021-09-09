@@ -17,7 +17,7 @@ Past sprints
 =======================================================================
 *2020 July 11 - 12*
 
-`Data umbrella + NYC PyLadies Scikit-learn Sprint <https://sites.google.com/view/nyc-2020-scikit-sprint/home>`_
+`Data Umbrella + NYC PyLadies Scikit-learn Online Sprint <https://sites.google.com/view/nyc-2020-scikit-sprint/home>`_
 ================================================================================================================
 *2020 June 6*
 
