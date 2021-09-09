@@ -5,7 +5,7 @@ Past sprints
 ==============================================================================
 *2021 June 26*
 
-`Data Umbrella Africa & Middle East(AFME) Scikit-learn Sprint <https://afme2021.dataumbrella.org/>`_
+`Data Umbrella Africa & Middle East (AFME) Scikit-learn Sprint <https://afme2021.dataumbrella.org/>`_
 ==============================================================================
 *2021 February 6*
 
