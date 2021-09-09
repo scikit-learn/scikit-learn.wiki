@@ -1,5 +1,5 @@
-### [Data umbrella Latin America Scikit-learn Sprint](https://latam2021.dataumbrella.org/)
-_2021 June 26_
+### [Data Umbrella Africa & Middle East (AFME) (Returning Contributors) Scikit-learn Sprint](https://afme2021rc.dataumbrella.org/)
+_2021 Oct 23_
 
 ---
 
