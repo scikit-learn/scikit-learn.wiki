@@ -58,7 +58,8 @@ _Sorted by scikit-learn module_
 
 [Utils](https://github.com/scikit-learn/scikit-learn/labels/module%3Autils)
 
-[Documentation](https://github.com/scikit-learn/scikit-learn/labels/Documentation)
+[Documentation](https://github.com/scikit-learn/scikit-learn/labels/Documentation):
+- [cmarmo](https://github.com/cmarmo): Sphinx, HTML
 
 [Continuous Integration](https://github.com/scikit-learn/scikit-learn/labels/Build%20%2F%20CI)
 
