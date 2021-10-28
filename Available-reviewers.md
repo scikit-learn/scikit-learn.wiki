@@ -1,0 +1,65 @@
+_Sorted by scikit-learn module_
+
+[Calibration](https://github.com/scikit-learn/scikit-learn/labels/module%3Acalibration)
+
+[Cluster](https://github.com/scikit-learn/scikit-learn/labels/module%3Acluster)
+
+[Common](https://github.com/scikit-learn/scikit-learn/labels/module%3Acommon)
+
+[Compose](https://github.com/scikit-learn/scikit-learn/labels/module%3Acompose)
+
+[Covariance](https://github.com/scikit-learn/scikit-learn/labels/module%3Acovariance)
+
+[Cross-decomposition](https://github.com/scikit-learn/scikit-learn/labels/module%3Across_decomposition)
+
+[Dataset](https://github.com/scikit-learn/scikit-learn/labels/module%3Adatasets)
+
+[Decomposition](https://github.com/scikit-learn/scikit-learn/labels/module%3Adecomposition)
+
+[Ensemble](https://github.com/scikit-learn/scikit-learn/labels/module%3Aensemble)
+
+[Feature Extraction](https://github.com/scikit-learn/scikit-learn/labels/module%3Afeature_extraction)
+
+[Feature Selection](https://github.com/scikit-learn/scikit-learn/labels/module%3Afeature_selection)
+
+[Gaussian process](https://github.com/scikit-learn/scikit-learn/labels/module%3Agaussian_process)
+
+[Impute](https://github.com/scikit-learn/scikit-learn/labels/module%3Aimpute)
+
+[Inspection](https://github.com/scikit-learn/scikit-learn/labels/module%3Ainspection)
+
+[Linear model](https://github.com/scikit-learn/scikit-learn/labels/module%3Alinear_model)
+
+[Manifold](https://github.com/scikit-learn/scikit-learn/labels/module%3Amanifold)
+
+[Metrics](https://github.com/scikit-learn/scikit-learn/labels/module%3Ametrics)
+
+[Mixture](https://github.com/scikit-learn/scikit-learn/labels/module%3Amixture)
+
+[Model selection](https://github.com/scikit-learn/scikit-learn/labels/module%3Amodel_selection)
+
+[Naive Bayes](https://github.com/scikit-learn/scikit-learn/labels/module%3Anaive_bayes)
+
+[Neighbors](https://github.com/scikit-learn/scikit-learn/labels/module%3Aneighbors)
+
+[Neural network](https://github.com/scikit-learn/scikit-learn/labels/module%3Aneural_network)
+
+[Pipeline](https://github.com/scikit-learn/scikit-learn/labels/module%3Apipeline)
+
+[preprocessing](https://github.com/scikit-learn/scikit-learn/labels/module%3Apreprocessing)
+
+[Random projection](https://github.com/scikit-learn/scikit-learn/labels/module%3Arandom_projection)
+
+[Semi supervised](https://github.com/scikit-learn/scikit-learn/labels/module%3Asemi_supervised)
+
+[SVM](https://github.com/scikit-learn/scikit-learn/labels/module%3Asvm)
+
+[Tree](https://github.com/scikit-learn/scikit-learn/labels/module%3Atree)
+
+[Utils](https://github.com/scikit-learn/scikit-learn/labels/module%3Autils)
+
+[Documentation](https://github.com/scikit-learn/scikit-learn/labels/Documentation)
+
+[Continuous Integration](https://github.com/scikit-learn/scikit-learn/labels/Build%20%2F%20CI)
+
+[Cython](https://github.com/scikit-learn/scikit-learn/labels/cython)
