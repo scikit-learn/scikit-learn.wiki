@@ -19,6 +19,7 @@ _Sorted by scikit-learn module_
 [Ensemble](https://github.com/scikit-learn/scikit-learn/labels/module%3Aensemble)
 
 [Feature Extraction](https://github.com/scikit-learn/scikit-learn/labels/module%3Afeature_extraction)
+- [rth](https://github.com/rth)
 
 [Feature Selection](https://github.com/scikit-learn/scikit-learn/labels/module%3Afeature_selection)
 
@@ -29,10 +30,12 @@ _Sorted by scikit-learn module_
 [Inspection](https://github.com/scikit-learn/scikit-learn/labels/module%3Ainspection)
 
 [Linear model](https://github.com/scikit-learn/scikit-learn/labels/module%3Alinear_model)
+- [rth](https://github.com/rth)
 
 [Manifold](https://github.com/scikit-learn/scikit-learn/labels/module%3Amanifold)
 
 [Metrics](https://github.com/scikit-learn/scikit-learn/labels/module%3Ametrics)
+- [rth](https://github.com/rth)
 
 [Mixture](https://github.com/scikit-learn/scikit-learn/labels/module%3Amixture)
 
@@ -41,12 +44,14 @@ _Sorted by scikit-learn module_
 [Naive Bayes](https://github.com/scikit-learn/scikit-learn/labels/module%3Anaive_bayes)
 
 [Neighbors](https://github.com/scikit-learn/scikit-learn/labels/module%3Aneighbors)
+- [rth](https://github.com/rth)
 
 [Neural network](https://github.com/scikit-learn/scikit-learn/labels/module%3Aneural_network)
 
 [Pipeline](https://github.com/scikit-learn/scikit-learn/labels/module%3Apipeline)
 
-[preprocessing](https://github.com/scikit-learn/scikit-learn/labels/module%3Apreprocessing)
+[Preprocessing](https://github.com/scikit-learn/scikit-learn/labels/module%3Apreprocessing)
+- [rth](https://github.com/rth)
 
 [Random projection](https://github.com/scikit-learn/scikit-learn/labels/module%3Arandom_projection)
 
