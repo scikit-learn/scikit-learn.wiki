@@ -3,6 +3,8 @@ Welcome to the scikit-learn wiki
 
 `Homepage <http://scikit-learn.org>`_
 
+[[Available reviewers | Available reviewers]]
+
 [[Sprint planning & Upcoming events | Upcoming events]]
 
 [[Triaging tips | Triaging tips]]
