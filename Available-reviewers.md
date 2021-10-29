@@ -2,13 +2,16 @@ _Sorted by scikit-learn module_
 
 [Calibration](https://github.com/scikit-learn/scikit-learn/labels/module%3Acalibration):
  - [lucyleeow](https://github.com/lucyleeow)
+ - [glemaitre](https://github.com/glemaitre)
 
 [Cluster](https://github.com/scikit-learn/scikit-learn/labels/module%3Acluster):
  - [jeremiedbb](https://github.com/jeremiedbb)
 
 [Common](https://github.com/scikit-learn/scikit-learn/labels/module%3Acommon):
+ - [glemaitre](https://github.com/glemaitre)
 
 [Compose](https://github.com/scikit-learn/scikit-learn/labels/module%3Acompose):
+ - [glemaitre](https://github.com/glemaitre)
 
 [Covariance](https://github.com/scikit-learn/scikit-learn/labels/module%3Acovariance):
 
@@ -23,6 +26,7 @@ _Sorted by scikit-learn module_
 
 [Ensemble](https://github.com/scikit-learn/scikit-learn/labels/module%3Aensemble):
  - [NicolasHug](https://github.com/NicolasHug) mostly hist-GBDT
+ - [glemaitre](https://github.com/glemaitre) bagging, random-forest, stacking
 
 [Feature Extraction](https://github.com/scikit-learn/scikit-learn/labels/module%3Afeature_extraction):
  - [rth](https://github.com/rth)
@@ -31,10 +35,12 @@ _Sorted by scikit-learn module_
  - [agramfort](https://github.com/agramfort)
 
 [Gaussian process](https://github.com/scikit-learn/scikit-learn/labels/module%3Agaussian_process):
+ - [glemaitre](https://github.com/glemaitre)
 
 [Impute](https://github.com/scikit-learn/scikit-learn/labels/module%3Aimpute):
 
 [Inspection](https://github.com/scikit-learn/scikit-learn/labels/module%3Ainspection):
+ - [glemaitre](https://github.com/glemaitre)
 
 [Linear model](https://github.com/scikit-learn/scikit-learn/labels/module%3Alinear_model):
  - [rth](https://github.com/rth)
@@ -63,10 +69,12 @@ _Sorted by scikit-learn module_
 [Neural network](https://github.com/scikit-learn/scikit-learn/labels/module%3Aneural_network):
 
 [Pipeline](https://github.com/scikit-learn/scikit-learn/labels/module%3Apipeline):
+ - [glemaitre](https://github.com/glemaitre)
 
 [Preprocessing](https://github.com/scikit-learn/scikit-learn/labels/module%3Apreprocessing):
  - [rth](https://github.com/rth)
  - [agramfort](https://github.com/agramfort)
+ - [glemaitre](https://github.com/glemaitre)
 
 [Random projection](https://github.com/scikit-learn/scikit-learn/labels/module%3Arandom_projection):
 
@@ -76,8 +84,10 @@ _Sorted by scikit-learn module_
  - [agramfort](https://github.com/agramfort)
 
 [Tree](https://github.com/scikit-learn/scikit-learn/labels/module%3Atree):
+ - [glemaitre](https://github.com/glemaitre)
 
 [Utils](https://github.com/scikit-learn/scikit-learn/labels/module%3Autils):
+ - [glemaitre](https://github.com/glemaitre)
 
 [Documentation](https://github.com/scikit-learn/scikit-learn/labels/Documentation):
  - [cmarmo](https://github.com/cmarmo) (Sphinx, HTML)
