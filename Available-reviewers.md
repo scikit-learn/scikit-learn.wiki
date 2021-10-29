@@ -18,9 +18,9 @@ _Sorted by scikit-learn module_
 
 [Decomposition](https://github.com/scikit-learn/scikit-learn/labels/module%3Adecomposition):
  - [jeremiedbb](https://github.com/jeremiedbb)
+ - [tomdlt](https://github.com/tomdlt)
 
 [Ensemble](https://github.com/scikit-learn/scikit-learn/labels/module%3Aensemble):
-
  - [NicolasHug](https://github.com/NicolasHug) mostly hist-GBDT
 
 [Feature Extraction](https://github.com/scikit-learn/scikit-learn/labels/module%3Afeature_extraction):
@@ -38,8 +38,10 @@ _Sorted by scikit-learn module_
 [Linear model](https://github.com/scikit-learn/scikit-learn/labels/module%3Alinear_model):
  - [rth](https://github.com/rth)
  - [agramfort](https://github.com/agramfort)
+ - [tomdlt](https://github.com/tomdlt)
 
 [Manifold](https://github.com/scikit-learn/scikit-learn/labels/module%3Amanifold):
+ - [tomdlt](https://github.com/tomdlt)
 
 [Metrics](https://github.com/scikit-learn/scikit-learn/labels/module%3Ametrics):
  - [rth](https://github.com/rth)
@@ -55,6 +57,7 @@ _Sorted by scikit-learn module_
 [Neighbors](https://github.com/scikit-learn/scikit-learn/labels/module%3Aneighbors):
  - [rth](https://github.com/rth)
  - [jjerphan](https://github.com/jjerphan)
+ - [tomdlt](https://github.com/tomdlt)
 
 [Neural network](https://github.com/scikit-learn/scikit-learn/labels/module%3Aneural_network):
 
