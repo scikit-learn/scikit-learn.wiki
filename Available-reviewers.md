@@ -3,6 +3,7 @@ _Sorted by scikit-learn module_
 [Calibration](https://github.com/scikit-learn/scikit-learn/labels/module%3Acalibration):
 
 [Cluster](https://github.com/scikit-learn/scikit-learn/labels/module%3Acluster):
+ - [jeremiedbb](https://github.com/jeremiedbb)
 
 [Common](https://github.com/scikit-learn/scikit-learn/labels/module%3Acommon):
 
@@ -16,6 +17,7 @@ _Sorted by scikit-learn module_
 [Dataset](https://github.com/scikit-learn/scikit-learn/labels/module%3Adatasets):
 
 [Decomposition](https://github.com/scikit-learn/scikit-learn/labels/module%3Adecomposition):
+ - [jeremiedbb](https://github.com/jeremiedbb)
 
 [Ensemble](https://github.com/scikit-learn/scikit-learn/labels/module%3Aensemble):
 
@@ -41,6 +43,7 @@ _Sorted by scikit-learn module_
 
 [Metrics](https://github.com/scikit-learn/scikit-learn/labels/module%3Ametrics):
  - [rth](https://github.com/rth)
+ - [jeremiedbb](https://github.com/jeremiedbb) pairwise
 
 [Mixture](https://github.com/scikit-learn/scikit-learn/labels/module%3Amixture):
  - [jjerphan](https://github.com/jjerphan)
@@ -79,3 +82,4 @@ _Sorted by scikit-learn module_
 
 [Cython](https://github.com/scikit-learn/scikit-learn/labels/cython):
  - [jjerphan](https://github.com/jjerphan)
+ - [jeremiedbb](https://github.com/jeremiedbb)
