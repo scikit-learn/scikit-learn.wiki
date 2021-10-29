@@ -1,6 +1,7 @@
 _Sorted by scikit-learn module_
 
 [Calibration](https://github.com/scikit-learn/scikit-learn/labels/module%3Acalibration):
+ - [lucyleeow](https://github.com/lucyleeow)
 
 [Cluster](https://github.com/scikit-learn/scikit-learn/labels/module%3Acluster):
  - [jeremiedbb](https://github.com/jeremiedbb)
@@ -80,6 +81,7 @@ _Sorted by scikit-learn module_
 
 [Documentation](https://github.com/scikit-learn/scikit-learn/labels/Documentation):
  - [cmarmo](https://github.com/cmarmo) (Sphinx, HTML)
+ - [lucyleeow](https://github.com/lucyleeow) (Sphinx-Gallery, Sphinx)
 
 [Continuous Integration](https://github.com/scikit-learn/scikit-learn/labels/Build%20%2F%20CI):
 
