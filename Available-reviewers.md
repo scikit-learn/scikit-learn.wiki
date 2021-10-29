@@ -1,71 +1,74 @@
 _Sorted by scikit-learn module_
 
 [Calibration](https://github.com/scikit-learn/scikit-learn/labels/module%3Acalibration):
-\
+
 [Cluster](https://github.com/scikit-learn/scikit-learn/labels/module%3Acluster):
-\
+
 [Common](https://github.com/scikit-learn/scikit-learn/labels/module%3Acommon):
-\
+
 [Compose](https://github.com/scikit-learn/scikit-learn/labels/module%3Acompose):
-\
+
 [Covariance](https://github.com/scikit-learn/scikit-learn/labels/module%3Acovariance):
-\
+
 [Cross-decomposition](https://github.com/scikit-learn/scikit-learn/labels/module%3Across_decomposition):
-\
+
 [Dataset](https://github.com/scikit-learn/scikit-learn/labels/module%3Adatasets):
-\
-[Decomposition](https://github.com/scikit-learn/scikit-learn/labels/module%3Adecomposition): [agramfort](https://github.com/agramfort)
-\
+
+[Decomposition](https://github.com/scikit-learn/scikit-learn/labels/module%3Adecomposition):
+
 [Ensemble](https://github.com/scikit-learn/scikit-learn/labels/module%3Aensemble):
-\
+
 [Feature Extraction](https://github.com/scikit-learn/scikit-learn/labels/module%3Afeature_extraction):
-[rth](https://github.com/rth)
-\
-[Feature Selection](https://github.com/scikit-learn/scikit-learn/labels/module%3Afeature_selection): [agramfort](https://github.com/agramfort)
-\
+ - [rth](https://github.com/rth)
+
+[Feature Selection](https://github.com/scikit-learn/scikit-learn/labels/module%3Afeature_selection):
+
 [Gaussian process](https://github.com/scikit-learn/scikit-learn/labels/module%3Agaussian_process):
-\
+
 [Impute](https://github.com/scikit-learn/scikit-learn/labels/module%3Aimpute):
-\
+
 [Inspection](https://github.com/scikit-learn/scikit-learn/labels/module%3Ainspection):
-\
-[Linear model](https://github.com/scikit-learn/scikit-learn/labels/module%3Alinear_model): [agramfort](https://github.com/agramfort)
-[rth](https://github.com/rth)
-\
+
+[Linear model](https://github.com/scikit-learn/scikit-learn/labels/module%3Alinear_model):
+ - [rth](https://github.com/rth)
+
 [Manifold](https://github.com/scikit-learn/scikit-learn/labels/module%3Amanifold):
-\
+
 [Metrics](https://github.com/scikit-learn/scikit-learn/labels/module%3Ametrics):
-[rth](https://github.com/rth)
-\
+ - [rth](https://github.com/rth)
+
 [Mixture](https://github.com/scikit-learn/scikit-learn/labels/module%3Amixture):
-\
+ - [jjerphan](https://github.com/jjerphan)
+
 [Model selection](https://github.com/scikit-learn/scikit-learn/labels/module%3Amodel_selection):
-\
+
 [Naive Bayes](https://github.com/scikit-learn/scikit-learn/labels/module%3Anaive_bayes):
-\
+
 [Neighbors](https://github.com/scikit-learn/scikit-learn/labels/module%3Aneighbors):
-[rth](https://github.com/rth)
-\
+ - [rth](https://github.com/rth)
+ - [jjerphan](https://github.com/jjerphan)
+
 [Neural network](https://github.com/scikit-learn/scikit-learn/labels/module%3Aneural_network):
-\
+
 [Pipeline](https://github.com/scikit-learn/scikit-learn/labels/module%3Apipeline):
-\
-[Preprocessing](https://github.com/scikit-learn/scikit-learn/labels/module%3Apreprocessing): [agramfort](https://github.com/agramfort)
-[rth](https://github.com/rth)
-\
+
+[Preprocessing](https://github.com/scikit-learn/scikit-learn/labels/module%3Apreprocessing):
+ - [rth](https://github.com/rth)
+
 [Random projection](https://github.com/scikit-learn/scikit-learn/labels/module%3Arandom_projection):
-\
+
 [Semi supervised](https://github.com/scikit-learn/scikit-learn/labels/module%3Asemi_supervised):
-\
-[SVM](https://github.com/scikit-learn/scikit-learn/labels/module%3Asvm): [agramfort](https://github.com/agramfort)
-\
+
+[SVM](https://github.com/scikit-learn/scikit-learn/labels/module%3Asvm):
+
 [Tree](https://github.com/scikit-learn/scikit-learn/labels/module%3Atree):
-\
+
 [Utils](https://github.com/scikit-learn/scikit-learn/labels/module%3Autils):
-\
+
 [Documentation](https://github.com/scikit-learn/scikit-learn/labels/Documentation):
-[cmarmo](https://github.com/cmarmo) (Sphinx, HTML)
-\
+ - [cmarmo](https://github.com/cmarmo) (Sphinx, HTML)
+
 [Continuous Integration](https://github.com/scikit-learn/scikit-learn/labels/Build%20%2F%20CI):
-\
+
 [Cython](https://github.com/scikit-learn/scikit-learn/labels/cython):
+ - [jjerphan](https://github.com/jjerphan)
