@@ -11,6 +11,7 @@ _Sorted by scikit-learn module_
 [Covariance](https://github.com/scikit-learn/scikit-learn/labels/module%3Acovariance):
 
 [Cross-decomposition](https://github.com/scikit-learn/scikit-learn/labels/module%3Across_decomposition):
+ - [agramfort](https://github.com/agramfort)
 
 [Dataset](https://github.com/scikit-learn/scikit-learn/labels/module%3Adatasets):
 
@@ -22,6 +23,7 @@ _Sorted by scikit-learn module_
  - [rth](https://github.com/rth)
 
 [Feature Selection](https://github.com/scikit-learn/scikit-learn/labels/module%3Afeature_selection):
+ - [agramfort](https://github.com/agramfort)
 
 [Gaussian process](https://github.com/scikit-learn/scikit-learn/labels/module%3Agaussian_process):
 
@@ -31,6 +33,7 @@ _Sorted by scikit-learn module_
 
 [Linear model](https://github.com/scikit-learn/scikit-learn/labels/module%3Alinear_model):
  - [rth](https://github.com/rth)
+ - [agramfort](https://github.com/agramfort)
 
 [Manifold](https://github.com/scikit-learn/scikit-learn/labels/module%3Amanifold):
 
@@ -54,12 +57,14 @@ _Sorted by scikit-learn module_
 
 [Preprocessing](https://github.com/scikit-learn/scikit-learn/labels/module%3Apreprocessing):
  - [rth](https://github.com/rth)
+ - [agramfort](https://github.com/agramfort)
 
 [Random projection](https://github.com/scikit-learn/scikit-learn/labels/module%3Arandom_projection):
 
 [Semi supervised](https://github.com/scikit-learn/scikit-learn/labels/module%3Asemi_supervised):
 
 [SVM](https://github.com/scikit-learn/scikit-learn/labels/module%3Asvm):
+ - [agramfort](https://github.com/agramfort)
 
 [Tree](https://github.com/scikit-learn/scikit-learn/labels/module%3Atree):
 
