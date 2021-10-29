@@ -14,14 +14,14 @@ _Sorted by scikit-learn module_
 \
 [Dataset](https://github.com/scikit-learn/scikit-learn/labels/module%3Adatasets):
 \
-[Decomposition](https://github.com/scikit-learn/scikit-learn/labels/module%3Adecomposition):
+[Decomposition](https://github.com/scikit-learn/scikit-learn/labels/module%3Adecomposition): [agramfort](https://github.com/agramfort)
 \
 [Ensemble](https://github.com/scikit-learn/scikit-learn/labels/module%3Aensemble):
 \
 [Feature Extraction](https://github.com/scikit-learn/scikit-learn/labels/module%3Afeature_extraction):
 [rth](https://github.com/rth)
 \
-[Feature Selection](https://github.com/scikit-learn/scikit-learn/labels/module%3Afeature_selection):
+[Feature Selection](https://github.com/scikit-learn/scikit-learn/labels/module%3Afeature_selection): [agramfort](https://github.com/agramfort)
 \
 [Gaussian process](https://github.com/scikit-learn/scikit-learn/labels/module%3Agaussian_process):
 \
@@ -29,7 +29,7 @@ _Sorted by scikit-learn module_
 \
 [Inspection](https://github.com/scikit-learn/scikit-learn/labels/module%3Ainspection):
 \
-[Linear model](https://github.com/scikit-learn/scikit-learn/labels/module%3Alinear_model):
+[Linear model](https://github.com/scikit-learn/scikit-learn/labels/module%3Alinear_model): [agramfort](https://github.com/agramfort)
 [rth](https://github.com/rth)
 \
 [Manifold](https://github.com/scikit-learn/scikit-learn/labels/module%3Amanifold):
@@ -50,14 +50,14 @@ _Sorted by scikit-learn module_
 \
 [Pipeline](https://github.com/scikit-learn/scikit-learn/labels/module%3Apipeline):
 \
-[Preprocessing](https://github.com/scikit-learn/scikit-learn/labels/module%3Apreprocessing):
+[Preprocessing](https://github.com/scikit-learn/scikit-learn/labels/module%3Apreprocessing): [agramfort](https://github.com/agramfort)
 [rth](https://github.com/rth)
 \
 [Random projection](https://github.com/scikit-learn/scikit-learn/labels/module%3Arandom_projection):
 \
 [Semi supervised](https://github.com/scikit-learn/scikit-learn/labels/module%3Asemi_supervised):
 \
-[SVM](https://github.com/scikit-learn/scikit-learn/labels/module%3Asvm):
+[SVM](https://github.com/scikit-learn/scikit-learn/labels/module%3Asvm): [agramfort](https://github.com/agramfort)
 \
 [Tree](https://github.com/scikit-learn/scikit-learn/labels/module%3Atree):
 \
