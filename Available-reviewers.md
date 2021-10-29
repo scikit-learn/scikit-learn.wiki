@@ -19,6 +19,8 @@ _Sorted by scikit-learn module_
 
 [Ensemble](https://github.com/scikit-learn/scikit-learn/labels/module%3Aensemble):
 
+ - [NicolasHug](https://github.com/NicolasHug) mostly hist-GBDT
+
 [Feature Extraction](https://github.com/scikit-learn/scikit-learn/labels/module%3Afeature_extraction):
  - [rth](https://github.com/rth)
 
