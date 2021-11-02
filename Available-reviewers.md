@@ -1,5 +1,3 @@
-_Sorted by scikit-learn module_
-
 [Calibration](https://github.com/scikit-learn/scikit-learn/labels/module%3Acalibration):
  - [lucyleeow](https://github.com/lucyleeow)
  - [glemaitre](https://github.com/glemaitre)
@@ -98,3 +96,6 @@ _Sorted by scikit-learn module_
 [Cython](https://github.com/scikit-learn/scikit-learn/labels/cython):
  - [jjerphan](https://github.com/jjerphan)
  - [jeremiedbb](https://github.com/jeremiedbb)
+
+[Novelty and outlier detection](https://scikit-learn.org/stable/modules/outlier_detection.html)
+- [albertcthomas](https://github.com/albertcthomas)
