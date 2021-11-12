@@ -68,11 +68,14 @@
 
 [Pipeline](https://github.com/scikit-learn/scikit-learn/labels/module%3Apipeline):
  - [glemaitre](https://github.com/glemaitre)
+ - [amueller](https://github.com/amueller)
 
 [Preprocessing](https://github.com/scikit-learn/scikit-learn/labels/module%3Apreprocessing):
  - [rth](https://github.com/rth)
  - [agramfort](https://github.com/agramfort)
  - [glemaitre](https://github.com/glemaitre)
+ - [amueller](https://github.com/amueller)
+
 
 [Random projection](https://github.com/scikit-learn/scikit-learn/labels/module%3Arandom_projection):
 
