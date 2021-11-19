@@ -44,6 +44,7 @@
  - [rth](https://github.com/rth)
  - [agramfort](https://github.com/agramfort)
  - [tomdlt](https://github.com/tomdlt)
+ - [lorentzenchr](https://github.com/lorentzenchr)
 
 [Manifold](https://github.com/scikit-learn/scikit-learn/labels/module%3Amanifold):
  - [tomdlt](https://github.com/tomdlt)
@@ -51,6 +52,7 @@
 [Metrics](https://github.com/scikit-learn/scikit-learn/labels/module%3Ametrics):
  - [rth](https://github.com/rth)
  - [jeremiedbb](https://github.com/jeremiedbb) pairwise
+ - [lorentzenchr](https://github.com/lorentzenchr) classification and regression
 
 [Mixture](https://github.com/scikit-learn/scikit-learn/labels/module%3Amixture):
  - [jjerphan](https://github.com/jjerphan)
