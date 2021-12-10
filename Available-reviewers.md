@@ -5,6 +5,7 @@
 
 [Cluster](https://github.com/scikit-learn/scikit-learn/labels/module%3Acluster):
  - [jeremiedbb](https://github.com/jeremiedbb)
+ - [ogrisel](https://github.com/ogrisel)
 
 [Common](https://github.com/scikit-learn/scikit-learn/labels/module%3Acommon):
  - [glemaitre](https://github.com/glemaitre)
@@ -29,6 +30,7 @@
 
 [Feature Extraction](https://github.com/scikit-learn/scikit-learn/labels/module%3Afeature_extraction):
  - [rth](https://github.com/rth)
+ - [ogrisel](https://github.com/ogrisel)
 
 [Feature Selection](https://github.com/scikit-learn/scikit-learn/labels/module%3Afeature_selection):
  - [agramfort](https://github.com/agramfort)
@@ -59,6 +61,7 @@
  - [jjerphan](https://github.com/jjerphan)
 
 [Model selection](https://github.com/scikit-learn/scikit-learn/labels/module%3Amodel_selection):
+ - [ogrisel](https://github.com/ogrisel)
 
 [Naive Bayes](https://github.com/scikit-learn/scikit-learn/labels/module%3Anaive_bayes):
 
