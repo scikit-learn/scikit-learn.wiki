@@ -27,6 +27,7 @@
 [Ensemble](https://github.com/scikit-learn/scikit-learn/labels/module%3Aensemble):
  - [NicolasHug](https://github.com/NicolasHug) mostly hist-GBDT
  - [glemaitre](https://github.com/glemaitre) bagging, random-forest, stacking
+ - [ogrisel](https://github.com/ogrisel)
 
 [Feature Extraction](https://github.com/scikit-learn/scikit-learn/labels/module%3Afeature_extraction):
  - [rth](https://github.com/rth)
@@ -84,6 +85,7 @@
 
 
 [Random projection](https://github.com/scikit-learn/scikit-learn/labels/module%3Arandom_projection):
+ - [ogrisel](https://github.com/ogrisel)
 
 [Semi supervised](https://github.com/scikit-learn/scikit-learn/labels/module%3Asemi_supervised):
 
