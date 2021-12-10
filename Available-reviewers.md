@@ -1,6 +1,7 @@
 [Calibration](https://github.com/scikit-learn/scikit-learn/labels/module%3Acalibration):
  - [lucyleeow](https://github.com/lucyleeow)
  - [glemaitre](https://github.com/glemaitre)
+ - [ogrisel](https://github.com/ogrisel)
 
 [Cluster](https://github.com/scikit-learn/scikit-learn/labels/module%3Acluster):
  - [jeremiedbb](https://github.com/jeremiedbb)
