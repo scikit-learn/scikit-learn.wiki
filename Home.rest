@@ -26,6 +26,8 @@ Developer documentation
 
 [[C integer types: the missing manual]]
 
+[[Free and paid online courses]](https://skillcombo.com/)
+
 Working notes on implementation issues
 -------------------------------------------
 
